@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "23.11.2026 18:52",
-  "total_count": 243,
+  "updated_at": "24.11.2026 18:41",
+  "total_count": 245,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -19,8 +19,8 @@
       "id": "233ea98fb93d",
       "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-23T06:15:00",
-      "date_display": "23 Kasım 2026 • 06:15",
+      "date_iso": "2026-11-24T06:15:00",
+      "date_display": "24 Kasım 2026 • 06:15",
       "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
@@ -31,8 +31,8 @@
       "id": "d7ec36347fdc",
       "title": "Antalya Kum Heykel Müzesi - 2026",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-23T09:00:00",
-      "date_display": "23 Kasım 2026 • 09:00",
+      "date_iso": "2026-11-24T09:00:00",
+      "date_display": "24 Kasım 2026 • 09:00",
       "venue": "Antalya Kum Heykel Müzesi",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
@@ -43,61 +43,13 @@
       "id": "1e6d6256c672",
       "title": "The Land of Legends Theme Park",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-23T10:00:00",
-      "date_display": "23 Kasım 2026 • 10:00",
+      "date_iso": "2026-11-24T10:00:00",
+      "date_display": "24 Kasım 2026 • 10:00",
       "venue": "The Land of Legends, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
       "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
       "source": "Biletix"
-    },
-    {
-      "id": "099ccb522181",
-      "title": "Rastgele Sofra",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-11-23T19:30:00",
-      "date_display": "23 Kasım 2026 • 19:30",
-      "venue": "Lara Balık, Antalya",
-      "price": "₺3000",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/rastgele-sofra-20261103155834055-ad54f6c15af0.jpg",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/rastgele-sofra",
-      "source": "Bubilet"
-    },
-    {
-      "id": "e3db64cafb5d",
-      "title": "Sevimli Dostlar",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-11-23T20:00:00",
-      "date_display": "23 Kasım 2026 • 20:00",
-      "venue": "Antalya Nazım Hikmet Kongre ve Fuar Merkezi",
-      "price": "₺250",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sevimli-dostlar-tiyatro-ozgun-20261012956251516d30691874fa6a01ed52deaa52d05.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/sevimli-dostlar-tiyatro-oyunu",
-      "source": "Biletinial"
-    },
-    {
-      "id": "b8bafac8f98e",
-      "title": "Hayvan Çiftliği",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-11-23T20:00:00",
-      "date_display": "23 Kasım 2026 • 20:00",
-      "venue": "Alanya Kültür Merkezi A Salonu, Antalya",
-      "price": "₺750",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hayvan-ciftligi-angora-2026102615231c19e796380b547fc90f8de3847773c4d.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/hayvan-ciftligi",
-      "source": "Biletinial"
-    },
-    {
-      "id": "91785622175f",
-      "title": "Kime Niyet Kime Kısmet",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-11-23T20:00:00",
-      "date_display": "23 Kasım 2026 • 20:00",
-      "venue": "Antalya Nazım Hikmet Kongre ve Fuar Merkezi",
-      "price": "₺250",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kime-niyet-kime-kismet-20261010154538c7700bef022d4093b475eb8496fbf651.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kime-niyet-kime-kismet",
-      "source": "Biletinial"
     },
     {
       "id": "e26affa5c1ac",
@@ -110,30 +62,6 @@
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5FI81-bu26.avif",
       "url": "https://www.biletix.com/etkinlik/5FI97/TURKIYE/tr",
       "source": "Biletix"
-    },
-    {
-      "id": "e6ab3f150ade",
-      "title": "The Sponge Performance Hall Konserleri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-11-24T19:00:00",
-      "date_display": "24 Kasım 2026 • 19:00",
-      "venue": "The Sponge Performance, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/293386251-spongee.jpg",
-      "url": "https://www.biletix.com/etkinlik-grup/293386251/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "74bcc5167550",
-      "title": "ÜÇ KEDİ BİR DİLEK (Ç.O.) FİLOZOF ÇOCUKLAR PROJESİ",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-24T20:00:00",
-      "date_display": "24 Kasım 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺80",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-20261026165144b76acedd5847487c9b74fc42f88e77df.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
-      "source": "Biletinial"
     },
     {
       "id": "279f7d66d656",
@@ -217,6 +145,18 @@
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5FI08-keloglan.avif",
       "url": "https://www.biletix.com/etkinlik/5FI98/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "e6ab3f150ade",
+      "title": "The Sponge Performance Hall Konserleri",
+      "category": "Konser & Müzik",
+      "date_iso": "2026-11-25T19:00:00",
+      "date_display": "25 Kasım 2026 • 19:00",
+      "venue": "The Sponge Performance, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/293386251-spongee.jpg",
+      "url": "https://www.biletix.com/etkinlik-grup/293386251/TURKIYE/tr",
       "source": "Biletix"
     },
     {
@@ -664,6 +604,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "0f19047c560e",
+      "title": "Pinokyo",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-11-28T20:00:00",
+      "date_display": "28 Kasım 2026 • 20:00",
+      "venue": "Antalya",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/pinokyo-korebe-202681314125011b339d8e03487180344cbdc9376ce5.png",
+      "url": "https://biletinial.com/tr-tr/tiyatro/pinokyo-cocuk-oyun",
+      "source": "Biletinial"
+    },
+    {
       "id": "aea8abf26be2",
       "title": "Kerimcan Durmaz",
       "category": "Konser & Müzik",
@@ -901,18 +853,6 @@
       "price": "₺800",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olduresiye-sevgili-20269291327438c77a92aa5184d9283c7b1ab730a94da.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/olduresiye-sevgili",
-      "source": "Biletinial"
-    },
-    {
-      "id": "49887f10072d",
-      "title": "Ölmüşü Öldürsene O....spu",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olmusu-oldursene-ospu-20251219146408ee9b10fcfe847b498c42cd1a2e0e3f5.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/olmusu-oldursene-ospu",
       "source": "Biletinial"
     },
     {
@@ -2776,6 +2716,18 @@
       "source": "Bubilet"
     },
     {
+      "id": "e997dea4dfa9",
+      "title": "Alevli Günler",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-01-30T20:00:00",
+      "date_display": "30 Ocak 2027 • 20:00",
+      "venue": "Antalya",
+      "price": "₺1178",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/alevli-gunler-20231024172253b5710e217a344f09be2fc896584cea18.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/alevli-gunler-",
+      "source": "Biletinial"
+    },
+    {
       "id": "0014a275adc5",
       "title": "Alevli Günler",
       "category": "Tiyatro & Sahne",
@@ -2836,6 +2788,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "03addac0a202",
+      "title": "Ahiyan",
+      "category": "Konser & Müzik",
+      "date_iso": "2027-02-05T22:00:00",
+      "date_display": "5 Şubat 2027 • 22:00",
+      "venue": "The Sponge Performance, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/6IHA4-BU27.avif",
+      "url": "https://www.biletix.com/etkinlik/6OT00/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "80bb52478a4e",
       "title": "Candles and Echoes: Sevgililer Günü Özel 'Sezen Aksu Şarkıları'",
       "category": "Konser & Müzik",
@@ -2857,6 +2821,30 @@
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5BP9626su.avif",
       "url": "https://www.biletix.com/etkinlik/6BP02/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "b4ccef54f2fa",
+      "title": "Kocamın Karısı",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-02-25T20:00:00",
+      "date_display": "25 Şubat 2027 • 20:00",
+      "venue": "Antalya Türkan Şoray Kültür Merkezi",
+      "price": "₺1000",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kocamin-karisi-tiyatro-oyunu-20269815312a546d2b4da3e44c586a353a6fec4838a.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kocamin-karisi-tiyatro-oyunu",
+      "source": "Biletinial"
+    },
+    {
+      "id": "3a58cb30b588",
+      "title": "Olağanüstü Bir Gece",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-02-26T20:30:00",
+      "date_display": "26 Şubat 2027 • 20:30",
+      "venue": "Türkan Şoray Kültür Merkezi, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5CXBI-olaganustubu26.avif",
+      "url": "https://www.biletix.com/etkinlik/6CX02/TURKIYE/tr",
       "source": "Biletix"
     },
     {
@@ -2896,6 +2884,18 @@
       "source": "Biletix"
     },
     {
+      "id": "1525460429e2",
+      "title": "Cambazın Cenazesi",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-03-18T20:00:00",
+      "date_display": "18 Mart 2027 • 20:00",
+      "venue": "Antalya Türkan Şoray Kültür Merkezi",
+      "price": "₺1000",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/cambazin-cenazesi-bati-2026211926176bc9b07e3fc458ab45ebdbf5159fc5a.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/cambazin-cenazesi-bati",
+      "source": "Biletinial"
+    },
+    {
       "id": "ecebdf89e770",
       "title": "Jül Sezar",
       "category": "Konser & Müzik",
@@ -2917,6 +2917,30 @@
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/soytarilar548193388_26su.avif",
       "url": "https://www.biletix.com/etkinlik/6BP03/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "26b75878d256",
+      "title": "Boşanma Teklifi",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-03-31T20:00:00",
+      "date_display": "31 Mart 2027 • 20:00",
+      "venue": "Antalya Türkan Şoray Kültür Merkezi",
+      "price": "₺900",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bosanma-teklifi-2025869443da8edd1a79d94559ae9a0ef042e4dea5.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bosanma-teklifi",
+      "source": "Biletinial"
+    },
+    {
+      "id": "71639a471d49",
+      "title": "Boşanma Teklifi",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-03-31T20:30:00",
+      "date_display": "31 Mart 2027 • 20:30",
+      "venue": "Türkan Şoray Kültür Merkezi, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/4CZ83-bosanmateklifi.jpg",
+      "url": "https://www.biletix.com/etkinlik/6CX04/TURKIYE/tr",
       "source": "Biletix"
     },
     {
