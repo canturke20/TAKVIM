@@ -1,6 +1,6 @@
 {
   "city": "Antalya",
-  "updated_at": "26.11.2026 17:55",
+  "updated_at": "26.11.2026 20:46",
   "total_count": 245,
   "categories": [
     "Atölye & Çocuk",
@@ -76,6 +76,30 @@
       "source": "Biletinial"
     },
     {
+      "id": "91c1f209fc15",
+      "title": "Sağlam Bir Zemin Arayışı",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-11-26T20:00:00",
+      "date_display": "26 Kasım 2026 • 20:00",
+      "venue": "Antalya İpekten Sahne",
+      "price": "₺500",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/saglam-bir-zemin-arayisi-20261031171631b2cc0abedb0e42ed97311494b4c881d4.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/saglam-bir-zemin-arayisi",
+      "source": "Biletinial"
+    },
+    {
+      "id": "513a2fe305bf",
+      "title": "Espresso ve Eskiler",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-11-26T20:00:00",
+      "date_display": "26 Kasım 2026 • 20:00",
+      "venue": "Mall of Antalya Küçük Salon",
+      "price": "₺400",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/espresso-ve-eskiler-20261026949520c9a9e4a9adc461ead54b206a9983777.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/espresso-ve-eskiler",
+      "source": "Biletinial"
+    },
+    {
       "id": "fe6e8e616ddd",
       "title": "Göçmen",
       "category": "Tiyatro & Sahne",
@@ -97,30 +121,6 @@
       "price": "₺130",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/teror-antalya-sehir-tiyatrolari-2026102014319b411d9e2b92c4348b7394c8af6299e60.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/teror-ast",
-      "source": "Biletinial"
-    },
-    {
-      "id": "513a2fe305bf",
-      "title": "Espresso ve Eskiler",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-11-26T20:00:00",
-      "date_display": "26 Kasım 2026 • 20:00",
-      "venue": "Mall of Antalya Küçük Salon",
-      "price": "₺400",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/espresso-ve-eskiler-20261026949520c9a9e4a9adc461ead54b206a9983777.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/espresso-ve-eskiler",
-      "source": "Biletinial"
-    },
-    {
-      "id": "91c1f209fc15",
-      "title": "Sağlam Bir Zemin Arayışı",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-11-26T20:00:00",
-      "date_display": "26 Kasım 2026 • 20:00",
-      "venue": "Antalya İpekten Sahne",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/saglam-bir-zemin-arayisi-20261031171631b2cc0abedb0e42ed97311494b4c881d4.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/saglam-bir-zemin-arayisi",
       "source": "Biletinial"
     },
     {
@@ -2002,7 +2002,7 @@
       "date_iso": "2026-12-20T20:00:00",
       "date_display": "20 Aralık 2026 • 20:00",
       "venue": "Antalya Türkan Şoray Kültür Merkezi",
-      "price": "₺1200",
+      "price": "₺1500",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ayna-konseri-20258291439432127eec3c7ed49268e8cc2b7087be819.jpg",
       "url": "https://biletinial.com/tr-tr/muzik/ayna-konserii",
       "source": "Biletinial"
