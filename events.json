@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "30.11.2026 19:44",
-  "total_count": 224,
+  "updated_at": "02.12.2026 02:40",
+  "total_count": 210,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -16,222 +16,6 @@
   ],
   "events": [
     {
-      "id": "233ea98fb93d",
-      "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T06:15:00",
-      "date_display": "30 Kasım 2026 • 06:15",
-      "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
-      "url": "https://www.biletix.com/etkinlik/5FCK2/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "d7ec36347fdc",
-      "title": "Antalya Kum Heykel Müzesi - 2026",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T09:00:00",
-      "date_display": "30 Kasım 2026 • 09:00",
-      "venue": "Antalya Kum Heykel Müzesi",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
-      "url": "https://www.biletix.com/etkinlik/5SAN3/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "1e6d6256c672",
-      "title": "The Land of Legends Theme Park",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T10:00:00",
-      "date_display": "30 Kasım 2026 • 10:00",
-      "venue": "The Land of Legends, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
-      "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "5abb926d6c0c",
-      "title": "Tufting Atölyesi - Kasım",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T19:00:00",
-      "date_display": "30 Kasım 2026 • 19:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/tuffing-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5HKSM/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "8b655691f155",
-      "title": "Takı Charm Tasarım Atölyesi - Kasım Ayı Etkinlikleri",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/charmatolye-19-10-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5EHHI/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "9cec5ce26836",
-      "title": "Parfüm Yapım Atölyesi - Kasım Ayı Etkinlikleri",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5EHHC-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5EHHK/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "940068d8e989",
-      "title": "Kumda Türk Kahvesi Atölyesi ve Fal Bakımı",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HK82-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5HK89/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "f80c4750e82b",
-      "title": "Vitray Boyama Atölyesi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HK91-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5HK98/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "5e95ff415f75",
-      "title": "Dünya Çayları ve Türk Çayı Demleme Atölyesi - Kasım",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HKSX-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5HKSY/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "f8ce34ca6fbf",
-      "title": "Mozaik Mumluk Atölyesi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HKT6-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5HKT7/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "5f8b02f9a015",
-      "title": "Seramik Boyama Atölyesi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HKT9-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5HKU6/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "c36109a37fea",
-      "title": "Kinusaiga Atölyesi - Kasım",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/kinusaiga-21-10-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5HLS7/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "f1390abb7651",
-      "title": "Mozaik Lamba Atölyesi - Kasım",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/mozaiklamba-21-10-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5HLT7/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "b12ff534b5ca",
-      "title": "Öldüresiye Sevgili",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺800",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olduresiye-sevgili-20269291327438c77a92aa5184d9283c7b1ab730a94da.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/olduresiye-sevgili",
-      "source": "Biletinial"
-    },
-    {
-      "id": "72bfe3cb8636",
-      "title": "Haydi Karına Koş",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-11-30T20:00:00",
-      "date_display": "30 Kasım 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺350",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/haydi-karina-kos-202692174220b73d59cb4504488b919237db3c2cbacd.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/haydi-karina-kos-agt",
-      "source": "Biletinial"
-    },
-    {
-      "id": "33fdce6b828b",
-      "title": "Muhammed Ali",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-11-30T20:30:00",
-      "date_display": "30 Kasım 2026 • 20:30",
-      "venue": "Türkan Şoray Kültür Merkezi - Antalya",
-      "price": "₺986.4",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/muhammed-ali-12682.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/muhammed-ali",
-      "source": "Bubilet"
-    },
-    {
-      "id": "e6ab3f150ade",
-      "title": "The Sponge Performance Hall Konserleri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-01T19:00:00",
-      "date_display": "1 Aralık 2026 • 19:00",
-      "venue": "The Sponge Performance, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/293386251-spongee.jpg",
-      "url": "https://www.biletix.com/etkinlik-grup/293386251/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "99d958db1f8b",
-      "title": "Öldüresiye Sevgili",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-01T20:00:00",
-      "date_display": "1 Aralık 2026 • 20:00",
-      "venue": "Türkan Şoray Kültür Merkezi, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5KFC8-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5KFCA/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
       "id": "f101319fe4ce",
       "title": "Öldüresiye Sevgili Tiyatro Oyunu",
       "category": "Tiyatro & Sahne",
@@ -244,30 +28,6 @@
       "source": "Bubilet"
     },
     {
-      "id": "36784e84feaf",
-      "title": "Piano Next - Yeni Kuşağın Piyanistleri - Can Erkekli - Derin Zehra Erdem - Serdar Yekta Elmas",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-01T20:30:00",
-      "date_display": "1 Aralık 2026 • 20:30",
-      "venue": "Atatürk KM - Aspendos Salonu, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/57PP0-nrml.avif",
-      "url": "https://www.biletix.com/etkinlik/57PP3/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "348a4411fbff",
-      "title": "Venüs",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-01T22:00:00",
-      "date_display": "1 Aralık 2026 • 22:00",
-      "venue": "Holly Stone Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5OF86-bu26.avif",
-      "url": "https://www.biletix.com/etkinlik/5OF96/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
       "id": "b20241d2acc0",
       "title": "Venüs Konseri",
       "category": "Konser & Müzik",
@@ -278,6 +38,54 @@
       "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/venus-konseri-20260913122922563-ed0d6df7187e.jpg",
       "url": "https://www.bubilet.com.tr/antalya/etkinlik/venus-konseri--",
       "source": "Bubilet"
+    },
+    {
+      "id": "233ea98fb93d",
+      "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-02T06:15:00",
+      "date_display": "2 Aralık 2026 • 06:15",
+      "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
+      "url": "https://www.biletix.com/etkinlik/5FCK2/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "d7ec36347fdc",
+      "title": "Antalya Kum Heykel Müzesi - 2026",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-02T09:00:00",
+      "date_display": "2 Aralık 2026 • 09:00",
+      "venue": "Antalya Kum Heykel Müzesi",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
+      "url": "https://www.biletix.com/etkinlik/5SAN3/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "1e6d6256c672",
+      "title": "The Land of Legends Theme Park",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-02T10:00:00",
+      "date_display": "2 Aralık 2026 • 10:00",
+      "venue": "The Land of Legends, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
+      "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "e6ab3f150ade",
+      "title": "The Sponge Performance Hall Konserleri",
+      "category": "Konser & Müzik",
+      "date_iso": "2026-12-02T19:00:00",
+      "date_display": "2 Aralık 2026 • 19:00",
+      "venue": "The Sponge Performance, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/293386251-spongee.jpg",
+      "url": "https://www.biletix.com/etkinlik-grup/293386251/TURKIYE/tr",
+      "source": "Biletix"
     },
     {
       "id": "bc6ed1531b65",
@@ -640,6 +448,42 @@
       "source": "Biletinial"
     },
     {
+      "id": "8dd4b6ce6499",
+      "title": "Bilim Karnavalı",
+      "category": "Festival & Parti",
+      "date_iso": "2026-12-05T20:00:00",
+      "date_display": "5 Aralık 2026 • 20:00",
+      "venue": "Antalya Muratpaşa Belediyesi Kültür Salonu",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bilim-show-akm-2025102511822392413c4092e4ed787162ae0f67abf4e.png",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bilim-show-akm",
+      "source": "Biletinial"
+    },
+    {
+      "id": "d99cebe06f9f",
+      "title": "Doğaçlama Komedi - Komikaze",
+      "category": "Stand-Up & Komedi",
+      "date_iso": "2026-12-05T20:00:00",
+      "date_display": "5 Aralık 2026 • 20:00",
+      "venue": "Sürekli Tiyatro - Cep Sahne, Antalya",
+      "price": "₺350",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogaclama-komedi-komikaze-2026716920429c548b93a754b7884b8e6f8826bb697.png",
+      "url": "https://biletinial.com/tr-tr/tiyatro/dogaclama-komedi-komikaze",
+      "source": "Biletinial"
+    },
+    {
+      "id": "ac9d03c5929f",
+      "title": "Gizemli Bir Cinayet",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-05T20:00:00",
+      "date_display": "5 Aralık 2026 • 20:00",
+      "venue": "Mall of Antalya Küçük Salon",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/gizemli-bir-cinayet-202611111732263d02d73368934996b80c8c8a37dd7e50.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/gizemli-bir-cinayet",
+      "source": "Biletinial"
+    },
+    {
       "id": "e23ddd10baeb",
       "title": "Çağdaş Özkan - Anatolian Piano",
       "category": "Konser & Müzik",
@@ -685,6 +529,18 @@
       "price": "₺1750",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hayatim-yalan-mehmet-ali-erbil-202682894310aa33be9e612c4979965536b5ed7f88a5.jpeg",
       "url": "https://biletinial.com/tr-tr/tiyatro/hayatim-yalan-mehmet-ali-erbil",
+      "source": "Biletinial"
+    },
+    {
+      "id": "9bf84126538d",
+      "title": "Zümrüdü Anka",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-06T20:00:00",
+      "date_display": "6 Aralık 2026 • 20:00",
+      "venue": "Yıldız Kenter Sahnesi - Işıklar, Antalya",
+      "price": "₺80",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/zumrudu-anka-antalya-sehir-tiyatrolari-202610201455566909db9d7534b2faeedce1be5d16d38.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/zumrudu-anka-ast",
       "source": "Biletinial"
     },
     {
@@ -1840,6 +1696,18 @@
       "source": "Bubilet"
     },
     {
+      "id": "ba242143f04a",
+      "title": "Fırtına",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-26T20:00:00",
+      "date_display": "26 Aralık 2026 • 20:00",
+      "venue": "Doğu Garajı Büyük Sahne, Antalya",
+      "price": "₺180",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/firtina-antalya-sehir-tiyatrolari-2026102013192072eaf32dc4844a53b38775d231dd1a6c.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/firtina-ast",
+      "source": "Biletinial"
+    },
+    {
       "id": "d32c75eb8d72",
       "title": "Gaye Su Akyol Konseri",
       "category": "Konser & Müzik",
@@ -1864,18 +1732,6 @@
       "source": "Biletix"
     },
     {
-      "id": "6902c9952771",
-      "title": "KIRMIZI CÜCE",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-27T20:00:00",
-      "date_display": "27 Aralık 2026 • 20:00",
-      "venue": "Haşim İşcan K.M - DT Sahnesi, Antalya",
-      "price": "₺80",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kirmizi-cuce-202612016245782a39cf027694d7ab2e0898862fc4beb.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kirmizi-cuce",
-      "source": "Biletinial"
-    },
-    {
       "id": "f86cff352b67",
       "title": "Yeni Yıl Konseri",
       "category": "Konser & Müzik",
@@ -1885,30 +1741,6 @@
       "price": "₺1000",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yeni-yil-konseri-elverdi-202611191524260a774ada82194223b6d217a04eeb0cd3.png",
       "url": "https://biletinial.com/tr-tr/muzik/yeni-yil-konseri-elverdi",
-      "source": "Biletinial"
-    },
-    {
-      "id": "74bcc5167550",
-      "title": "ÜÇ KEDİ BİR DİLEK (Ç.O.) FİLOZOF ÇOCUKLAR PROJESİ",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-29T20:00:00",
-      "date_display": "29 Aralık 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺80",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-20261026165144b76acedd5847487c9b74fc42f88e77df.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
-      "source": "Biletinial"
-    },
-    {
-      "id": "64f7404b1806",
-      "title": "Hadi Öldürsene Canikom",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-29T20:00:00",
-      "date_display": "29 Aralık 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hadi-oldursene-canikom-dada-2025422173640e32ce4815fa6454fa0117ac68742374e.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/hadi-oldursene-canikom-dada",
       "source": "Biletinial"
     },
     {
@@ -2315,7 +2147,7 @@
       "date_display": "26 Ocak 2027 • 20:00",
       "venue": "Antalya Türkan Şoray Kültür Merkezi",
       "price": "₺950",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olunce-ara-202610151632134b17588e84ea4529a9343bb9120bff7f.jpg",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olunce-ara-202612113285269ebd5429aef47bcb75967b8a693d3ac.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/olunce-ara",
       "source": "Biletinial"
     },
@@ -2500,18 +2332,6 @@
       "source": "Bubilet"
     },
     {
-      "id": "49887f10072d",
-      "title": "Ölmüşü Öldürsene O....spu",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2027-02-24T20:00:00",
-      "date_display": "24 Şubat 2027 • 20:00",
-      "venue": "Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/olmusu-oldursene-ospu-20251219146408ee9b10fcfe847b498c42cd1a2e0e3f5.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/olmusu-oldursene-ospu",
-      "source": "Biletinial"
-    },
-    {
       "id": "433bebedb653",
       "title": "Kocamın  Karısı",
       "category": "Tiyatro & Sahne",
@@ -2678,6 +2498,18 @@
       "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/emir-can-igrek-konser-20260930135546277-4495077657f6.jpg",
       "url": "https://www.bubilet.com.tr/antalya/etkinlik/-emir-can-igrek-konser",
       "source": "Bubilet"
+    },
+    {
+      "id": "8a963f3197df",
+      "title": "Teoman",
+      "category": "Konser & Müzik",
+      "date_iso": "2027-05-21T21:00:00",
+      "date_display": "21 Mayıs 2027 • 21:00",
+      "venue": "Antalya Açıkhava",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/teoman-26-10-26-su.avif",
+      "url": "https://www.biletix.com/etkinlik/6JB16/TURKIYE/tr",
+      "source": "Biletix"
     },
     {
       "id": "89bce1e35589",
