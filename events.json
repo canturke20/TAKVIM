@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "10.12.2026 23:44",
-  "total_count": 197,
+  "updated_at": "12.12.2026 00:51",
+  "total_count": 195,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -15,198 +15,6 @@
     "Bubilet"
   ],
   "events": [
-    {
-      "id": "233ea98fb93d",
-      "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-10T06:15:00",
-      "date_display": "10 Aralık 2026 • 06:15",
-      "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
-      "url": "https://www.biletix.com/etkinlik/5FCK2/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "d7ec36347fdc",
-      "title": "Antalya Kum Heykel Müzesi - 2026",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-10T09:00:00",
-      "date_display": "10 Aralık 2026 • 09:00",
-      "venue": "Antalya Kum Heykel Müzesi",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
-      "url": "https://www.biletix.com/etkinlik/5SAN3/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "1e6d6256c672",
-      "title": "The Land of Legends Theme Park",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-10T10:00:00",
-      "date_display": "10 Aralık 2026 • 10:00",
-      "venue": "The Land of Legends, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
-      "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "c4725cc25b61",
-      "title": "Sevimli Dostlar",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-10T18:00:00",
-      "date_display": "10 Aralık 2026 • 18:00",
-      "venue": "Özgün Sahne, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN01-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5IN01/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "084202aa8300",
-      "title": "Yakın Plandan Bir Bakış (Kamera Önü Oyunculuk)",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-10T20:00:00",
-      "date_display": "10 Aralık 2026 • 20:00",
-      "venue": "Özgün Sahne, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN02-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5IN02/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "a660e56d203e",
-      "title": "Bu Hikaye Senden Uzun Osman",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-10T20:30:00",
-      "date_display": "10 Aralık 2026 • 20:30",
-      "venue": "Türkan Şoray Kültür Merkezi - Antalya",
-      "price": "₺1344",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/bu-hikaye-senden-uzun-osman-60548.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/bu-hikaye-senden-uzun-osman",
-      "source": "Bubilet"
-    },
-    {
-      "id": "9f9aeea9049c",
-      "title": "Emre Nalbantoğlu Konseri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-10T21:45:00",
-      "date_display": "10 Aralık 2026 • 21:45",
-      "venue": "Holly Stone Performance Hall Antalya",
-      "price": "₺499",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/emre-nalbantoglu-konseri-20261020070400804-b5cf67823985.jpg",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/emre-nalbantoglu-konseri",
-      "source": "Bubilet"
-    },
-    {
-      "id": "9557e9316e21",
-      "title": "Yeni Türkü Konseri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-10T22:00:00",
-      "date_display": "10 Aralık 2026 • 22:00",
-      "venue": "The Sponge Performance Hall, Antalya",
-      "price": "₺750",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/yeni-turku-konseri-59922.jpg",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/yeni-turku-konseri",
-      "source": "Bubilet"
-    },
-    {
-      "id": "e6ab3f150ade",
-      "title": "The Sponge Performance Hall Konserleri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-11T19:00:00",
-      "date_display": "11 Aralık 2026 • 19:00",
-      "venue": "The Sponge Performance, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/293386251-spongee.jpg",
-      "url": "https://www.biletix.com/etkinlik-grup/293386251/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "5ad4b8c34417",
-      "title": "8. Akra Meze Festivali",
-      "category": "Festival & Parti",
-      "date_iso": "2026-12-11T19:00:00",
-      "date_display": "11 Aralık 2026 • 19:00",
-      "venue": "Akra Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5CMEZ-201126su.avif",
-      "url": "https://www.biletix.com/etkinlik/5CMEZ/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "638170e120db",
-      "title": "Bu Hikaye Senden Uzun Osman",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-11T20:00:00",
-      "date_display": "11 Aralık 2026 • 20:00",
-      "venue": "Manavgat Atatürk Kültür Merkezi, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5STDC-osman1304.avif",
-      "url": "https://www.biletix.com/etkinlik/56V20/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "809424a96d1c",
-      "title": "Söz Sende (Konuşma ve Diksiyon)",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-11T20:00:00",
-      "date_display": "11 Aralık 2026 • 20:00",
-      "venue": "Özgün Sahne, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN03-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5IN03/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "4ba9557d39b3",
-      "title": "Kafatası",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-11T20:00:00",
-      "date_display": "11 Aralık 2026 • 20:00",
-      "venue": "Yıldız Kenter Sahnesi - Işıklar, Antalya",
-      "price": "₺130",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kafatasi-antalya-sehir-tiyatrolari-202610201330578ba9b652865342cb91415f7244ad8903.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kafatasi-ast",
-      "source": "Biletinial"
-    },
-    {
-      "id": "f2daf2c73242",
-      "title": "Erdal Kaya - Zikopişto",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-11T20:00:00",
-      "date_display": "11 Aralık 2026 • 20:00",
-      "venue": "Antalya Nazım Hikmet Kültür Merkezi",
-      "price": "₺750",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/erdal-kaya-zikopisto-2024101220255479d4d49945984c71ad53d72074db025f.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/erdal-kaya-zikopisto",
-      "source": "Biletinial"
-    },
-    {
-      "id": "00cbeddf2737",
-      "title": "Bu Hikaye Senden Uzun Osman",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-11T20:00:00",
-      "date_display": "11 Aralık 2026 • 20:00",
-      "venue": "Manavgat Atatürk Kültür Merkezi, Antalya",
-      "price": "₺2000",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bu-hikaye-senden-uzun-osman-20261261503541ded16149524800894ad9eff23f0a5d.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/bu-hikaye-senden-uzun-osman",
-      "source": "Biletinial"
-    },
-    {
-      "id": "863e9cf299c6",
-      "title": "Thom Pain - Hiçbir Şey Üzerine",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-11T20:00:00",
-      "date_display": "11 Aralık 2026 • 20:00",
-      "venue": "Panda Sahne, Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/thom-pain-hicbir-sey-uzerine-2026101105628e78c5c08184c4d47a2e099dcca6d9afe.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/thom-pain-hicbir-sey-uzerine",
-      "source": "Biletinial"
-    },
     {
       "id": "aa60b95acc4c",
       "title": "Emrah Kaman Yüksek Gelirim 2",
@@ -256,6 +64,42 @@
       "source": "Bubilet"
     },
     {
+      "id": "233ea98fb93d",
+      "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-12T06:15:00",
+      "date_display": "12 Aralık 2026 • 06:15",
+      "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
+      "url": "https://www.biletix.com/etkinlik/5FCK2/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "d7ec36347fdc",
+      "title": "Antalya Kum Heykel Müzesi - 2026",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-12T09:00:00",
+      "date_display": "12 Aralık 2026 • 09:00",
+      "venue": "Antalya Kum Heykel Müzesi",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
+      "url": "https://www.biletix.com/etkinlik/5SAN3/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "1e6d6256c672",
+      "title": "The Land of Legends Theme Park",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-12T10:00:00",
+      "date_display": "12 Aralık 2026 • 10:00",
+      "venue": "The Land of Legends, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
+      "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "0bf2357b7e5e",
       "title": "Kübi",
       "category": "Tiyatro & Sahne",
@@ -280,6 +124,18 @@
       "source": "Bubilet"
     },
     {
+      "id": "5ad4b8c34417",
+      "title": "8. Akra Meze Festivali",
+      "category": "Festival & Parti",
+      "date_iso": "2026-12-12T19:00:00",
+      "date_display": "12 Aralık 2026 • 19:00",
+      "venue": "Akra Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5CMEZ-201126su.avif",
+      "url": "https://www.biletix.com/etkinlik/5CMEZ/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "a16df7dbbcaf",
       "title": "Clown Atölyesi (Misafir)",
       "category": "Atölye & Çocuk",
@@ -292,18 +148,6 @@
       "source": "Biletix"
     },
     {
-      "id": "34c52dc8a629",
-      "title": "TAZİYE",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-12T20:00:00",
-      "date_display": "12 Aralık 2026 • 20:00",
-      "venue": "Haşim İşcan K.M - DT Sahnesi, Antalya",
-      "price": "₺105",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/taziye-20261026161659b7bc60c4ad1f4b88ad4e3933b6206341.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/taziye-dt",
-      "source": "Biletinial"
-    },
-    {
       "id": "1f06118d67f3",
       "title": "Küçük Prens Müzikli Çocuk Tiyatrosu",
       "category": "Atölye & Çocuk",
@@ -313,6 +157,18 @@
       "price": "₺400",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kucuk-prens-muzikli-cocuk-tiyatrosu-20269301417f53b24bd8bea4e42bed859fa6731d7e6.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/kucuk-prens-muzikli-cocuk-tiyatrosu-ant",
+      "source": "Biletinial"
+    },
+    {
+      "id": "34c52dc8a629",
+      "title": "TAZİYE",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-12T20:00:00",
+      "date_display": "12 Aralık 2026 • 20:00",
+      "venue": "Haşim İşcan K.M - DT Sahnesi, Antalya",
+      "price": "₺105",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/taziye-20261026161659b7bc60c4ad1f4b88ad4e3933b6206341.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/taziye-dt",
       "source": "Biletinial"
     },
     {
@@ -352,18 +208,6 @@
       "source": "Biletinial"
     },
     {
-      "id": "1f0813fb4041",
-      "title": "Palto",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-12T20:00:00",
-      "date_display": "12 Aralık 2026 • 20:00",
-      "venue": "Antalya Muratpaşa Belediyesi Kültür Salonu",
-      "price": "₺700",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/palto-umut-acar-2026102614282800645cb2b7f48839dca1cfb4fa07c94.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/palto-umut-acar",
-      "source": "Biletinial"
-    },
-    {
       "id": "c1c4a9904da3",
       "title": "Doğaçlama Bayii",
       "category": "Stand-Up & Komedi",
@@ -373,6 +217,18 @@
       "price": "₺500",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogaclama-bayii-202611101042965ba1361796a478cbdfec249751c4ff3.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/dogaclama-bayii-ipktnshne",
+      "source": "Biletinial"
+    },
+    {
+      "id": "1f0813fb4041",
+      "title": "Palto",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-12T20:00:00",
+      "date_display": "12 Aralık 2026 • 20:00",
+      "venue": "Antalya Muratpaşa Belediyesi Kültür Salonu",
+      "price": "₺600",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/palto-umut-acar-2026102614282800645cb2b7f48839dca1cfb4fa07c94.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/palto-umut-acar",
       "source": "Biletinial"
     },
     {
@@ -454,7 +310,7 @@
       "date_iso": "2026-12-13T20:00:00",
       "date_display": "13 Aralık 2026 • 20:00",
       "venue": "Antalya",
-      "price": "₺800",
+      "price": "₺750",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/the-illusionist-enver-ertas-202592163833396f10e50e574e198d889a44322bf42a.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/the-ullusionist-enver-ertas",
       "source": "Biletinial"
@@ -496,6 +352,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "eef261f53cbd",
+      "title": "Mavi İnci Müzikali",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-13T20:00:00",
+      "date_display": "13 Aralık 2026 • 20:00",
+      "venue": "Panda Sahne, Antalya",
+      "price": "₺500",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mavi-inci-muzikali-20261171958354edefe8efcbd45aabf0a0af83e2b2b6d.png",
+      "url": "https://biletinial.com/tr-tr/tiyatro/mavi-inci-muzikali",
+      "source": "Biletinial"
+    },
+    {
       "id": "e66d77323327",
       "title": "Sır",
       "category": "Tiyatro & Sahne",
@@ -520,15 +388,15 @@
       "source": "Biletinial"
     },
     {
-      "id": "eef261f53cbd",
-      "title": "Mavi İnci Müzikali",
+      "id": "147553b77d46",
+      "title": "Bir Yaz Günü Şarkısı",
       "category": "Tiyatro & Sahne",
       "date_iso": "2026-12-13T20:00:00",
       "date_display": "13 Aralık 2026 • 20:00",
-      "venue": "Panda Sahne, Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mavi-inci-muzikali-20261171958354edefe8efcbd45aabf0a0af83e2b2b6d.png",
-      "url": "https://biletinial.com/tr-tr/tiyatro/mavi-inci-muzikali",
+      "venue": "Mall of Antalya Küçük Salon",
+      "price": "₺200",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-yaz-gunu-sarkisi-2025117141954516bac1ea07148cfa5bf5977522ca050.png",
+      "url": "https://biletinial.com/tr-tr/tiyatro/bir-yaz-gunu-sarkisi",
       "source": "Biletinial"
     },
     {
@@ -832,6 +700,18 @@
       "source": "Biletix"
     },
     {
+      "id": "084202aa8300",
+      "title": "Yakın Plandan Bir Bakış (Kamera Önü Oyunculuk)",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-17T20:00:00",
+      "date_display": "17 Aralık 2026 • 20:00",
+      "venue": "Özgün Sahne, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN02-BU27.avif",
+      "url": "https://www.biletix.com/etkinlik/5IN02/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "fcbb249d7b7b",
       "title": "Tuna Kiremitçi - Şairin Şarkıları",
       "category": "Konser & Müzik",
@@ -890,6 +770,18 @@
       "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/anda-kolektif-nefes-astroloji-farkindalik-kampi-20261111125824107-f131fc2b09ef.jpg",
       "url": "https://www.bubilet.com.tr/antalya/etkinlik/anda-kolektif-nefes-astroloji-farkindalik-kampi",
       "source": "Bubilet"
+    },
+    {
+      "id": "809424a96d1c",
+      "title": "Söz Sende (Konuşma ve Diksiyon)",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-18T20:00:00",
+      "date_display": "18 Aralık 2026 • 20:00",
+      "venue": "Özgün Sahne, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN03-BU27.avif",
+      "url": "https://www.biletix.com/etkinlik/5IN03/TURKIYE/tr",
+      "source": "Biletix"
     },
     {
       "id": "c8f5d00f795b",
@@ -1108,6 +1000,18 @@
       "source": "Bubilet"
     },
     {
+      "id": "c4725cc25b61",
+      "title": "Sevimli Dostlar",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-22T18:00:00",
+      "date_display": "22 Aralık 2026 • 18:00",
+      "venue": "Özgün Sahne, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN01-BU27.avif",
+      "url": "https://www.biletix.com/etkinlik/5IN01/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "9bb6b0b207ec",
       "title": "Romantizmin İki Ustası | Marc Sabbah ile Mendelssohn ve Brahms",
       "category": "Konser & Müzik",
@@ -1168,6 +1072,18 @@
       "source": "Biletix"
     },
     {
+      "id": "27dcd4076678",
+      "title": "Vızıltı",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-23T20:00:00",
+      "date_display": "23 Aralık 2026 • 20:00",
+      "venue": "Doğu Garajı Performans Sahne 1, Antalya",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/vizilti-202625201834dc0fd8c9141b4a94864c67b9b33dc0bd.jpeg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/vizilti",
+      "source": "Biletinial"
+    },
+    {
       "id": "bbcdfb828232",
       "title": "Jurnal",
       "category": "Konser & Müzik",
@@ -1189,18 +1105,6 @@
       "price": "₺750",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/festivalin-genc-sesleri-can-ozhan-ile-keman-ve-oda-muzigi-20261113173218196623349fcf41fab283bf0192266313.jpg",
       "url": "https://biletinial.com/tr-tr/muzik/festivalin-genc-sesleri-can-ozhan-ile-keman-ve-oda-muzigi",
-      "source": "Biletinial"
-    },
-    {
-      "id": "37704c8407e9",
-      "title": "Antigone",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-24T20:00:00",
-      "date_display": "24 Aralık 2026 • 20:00",
-      "venue": "Doğu Garajı Performans Sahne 2, Antalya",
-      "price": "₺130",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/antigone-antalya-sehir-tiyatrolari-20261020131315e369e16320bf4537b1dac3d22ac7850e.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/antigone-ast",
       "source": "Biletinial"
     },
     {
@@ -1237,18 +1141,6 @@
       "price": "₺1750",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/eser-yenenler-ile-itiraf-et-202581893823a6e07943b88d4c388ff9e6c167e63b21.png",
       "url": "https://biletinial.com/tr-tr/tiyatro/eser-yenenler-ile-itiraf-et",
-      "source": "Biletinial"
-    },
-    {
-      "id": "f49ca7d28142",
-      "title": "Tiyatro Sporu",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-25T20:00:00",
-      "date_display": "25 Aralık 2026 • 20:00",
-      "venue": "Tiyatro ADA Sahnesi, Antalya",
-      "price": "₺300",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/tiyatro-sporu-ada-202656112939420078da160340538504f59702f64cf6.jpeg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/tiyatro-sporu-ada",
       "source": "Biletinial"
     },
     {
@@ -1324,18 +1216,6 @@
       "source": "Biletix"
     },
     {
-      "id": "9b304daba2f8",
-      "title": "Aşk Olsun",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-26T20:00:00",
-      "date_display": "26 Aralık 2026 • 20:00",
-      "venue": "Kırmızı Kalem Çadır Sahne, Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ask-olsun-kirmizi-kalem-20261211312106fa0c086240044d389ffcd89ce369d32.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/ask-olsun-tiyatro",
-      "source": "Biletinial"
-    },
-    {
       "id": "f11ee9fe6068",
       "title": "Balon Ağacı",
       "category": "Tiyatro & Sahne",
@@ -1396,6 +1276,54 @@
       "source": "Biletix"
     },
     {
+      "id": "8e6d87989c5a",
+      "title": "Minik Eller",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-27T20:00:00",
+      "date_display": "27 Aralık 2026 • 20:00",
+      "venue": "Tiyatro Özgün Sahnesi, Antalya",
+      "price": "₺250",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/minik-eller-20261231326177eddeda09e04e839a68f8938299a160.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/minik-eller",
+      "source": "Biletinial"
+    },
+    {
+      "id": "676815733440",
+      "title": "Madagaskar Sirki - Büyülü Dünya Turu",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-27T20:00:00",
+      "date_display": "27 Aralık 2026 • 20:00",
+      "venue": "Antalya",
+      "price": "₺250",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/madagaskar-sirki-buyulu-dunya-turu-20269101111488382a8ac61864bebbf3e7b7e4fa68970.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/madagaskar-sirki-buyulu-dunya-turu",
+      "source": "Biletinial"
+    },
+    {
+      "id": "98ed079f51a0",
+      "title": "Şair Evlenmesi",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-27T20:00:00",
+      "date_display": "27 Aralık 2026 • 20:00",
+      "venue": "Mall of Antalya Küçük Salon",
+      "price": "₺100",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sair-evlenmesi-antre-sahne-202693171447f04229d8f1654152b30492bd102f97f6.jpeg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sair-evlenmesi-antre-sahne",
+      "source": "Biletinial"
+    },
+    {
+      "id": "d2085a079f95",
+      "title": "Duraklar Versiyon 2",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-27T20:00:00",
+      "date_display": "27 Aralık 2026 • 20:00",
+      "venue": "Baküs Sahne, Antalya",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/duraklar-versiyon-2-20264211485484962342fb734ffd9de1f55575a47e67.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/duraklar-versiyon-iki",
+      "source": "Biletinial"
+    },
+    {
       "id": "f86cff352b67",
       "title": "Yeni Yıl Konseri",
       "category": "Konser & Müzik",
@@ -1405,6 +1333,18 @@
       "price": "₺1000",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yeni-yil-konseri-elverdi-202611191524260a774ada82194223b6d217a04eeb0cd3.png",
       "url": "https://biletinial.com/tr-tr/muzik/yeni-yil-konseri-elverdi",
+      "source": "Biletinial"
+    },
+    {
+      "id": "74bcc5167550",
+      "title": "ÜÇ KEDİ BİR DİLEK (Ç.O.) FİLOZOF ÇOCUKLAR PROJESİ",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-29T20:00:00",
+      "date_display": "29 Aralık 2026 • 20:00",
+      "venue": "Antalya",
+      "price": "₺80",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-20261026165144b76acedd5847487c9b74fc42f88e77df.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
       "source": "Biletinial"
     },
     {
@@ -1612,6 +1552,18 @@
       "source": "Biletix"
     },
     {
+      "id": "2c4f469b469b",
+      "title": "The Land of Legends Theme Park 2027",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2027-01-01T10:00:00",
+      "date_display": "1 Ocak 2027 • 10:00",
+      "venue": "The Land of Legends, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
+      "url": "https://www.biletix.com/etkinlik/6FNO1/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "eee8edce3294",
       "title": "Kendine Özgün (Doğaçlama) – Yılbaşı Özel",
       "category": "Stand-Up & Komedi",
@@ -1684,6 +1636,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "dd07ed4ba294",
+      "title": "Ozanların İzinden''Kadim Nefesler, Bugünün Avazı'' Konseri",
+      "category": "Konser & Müzik",
+      "date_iso": "2027-01-10T20:00:00",
+      "date_display": "10 Ocak 2027 • 20:00",
+      "venue": "Alanya Kültür Merkezi A Salonu, Antalya",
+      "price": "₺500",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozanlarin-izinden-20261211104358f2c5cb7895554c3bb2c766adba0e7523.jpg",
+      "url": "https://biletinial.com/tr-tr/muzik/ozanlarin-izinden",
+      "source": "Biletinial"
+    },
+    {
       "id": "ee792cc8f3f7",
       "title": "İki Başyapıt, Unutulmaz Bir Gece",
       "category": "Konser & Müzik",
@@ -1751,7 +1715,7 @@
       "date_display": "19 Ocak 2027 • 20:00",
       "venue": "Antalya AKM Aspendos Salonu",
       "price": "₺800",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozge-arslan-solo-konser-202610211547145c23400f13a64a97a53c4c3c8901b8d9.jpg",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozge-arslan-solo-konser-202612111727386c9ce2feada944b4bb0defeba943e006.jpg",
       "url": "https://biletinial.com/tr-tr/muzik/ozge-arslan-solo-konser",
       "source": "Biletinial"
     },
@@ -2149,6 +2113,18 @@
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5CXBI-olaganustubu26.avif",
       "url": "https://www.biletix.com/etkinlik/6CX02/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "d99fb96a30d4",
+      "title": "Baturay Özdemir - MASKARA",
+      "category": "Stand-Up & Komedi",
+      "date_iso": "2027-02-28T21:00:00",
+      "date_display": "28 Şubat 2027 • 21:00",
+      "venue": "Atatürk KM - Aspendos Salonu, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/6BO01-BOmaskara-1920.avif",
+      "url": "https://www.biletix.com/etkinlik/6BO08/TURKIYE/tr",
       "source": "Biletix"
     },
     {
