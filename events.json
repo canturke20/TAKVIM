@@ -1,6 +1,6 @@
 {
   "city": "Antalya",
-  "updated_at": "16.12.2026 03:59",
+  "updated_at": "16.12.2026 19:06",
   "total_count": 178,
   "categories": [
     "Atölye & Çocuk",
@@ -52,18 +52,6 @@
       "source": "Biletix"
     },
     {
-      "id": "a34312f4dddb",
-      "title": "Arı Maya",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-16T18:00:00",
-      "date_display": "16 Aralık 2026 • 18:00",
-      "venue": "Özgün Sahne, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5FI10-arimaya.avif",
-      "url": "https://www.biletix.com/etkinlik/5IN09/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
       "id": "13486399391d",
       "title": "İlker Gürsan - Halk Konseri",
       "category": "Konser & Müzik",
@@ -100,6 +88,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "619c40e2e322",
+      "title": "Hangi Ara",
+      "category": "Festival & Parti",
+      "date_iso": "2026-12-16T20:00:00",
+      "date_display": "16 Aralık 2026 • 20:00",
+      "venue": "Baküs Sahne, Antalya",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hangi-ara-kisa-kisa-fest-4-2026101511359652a2b26bc8d448ea098c11c1ebebef8.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/hangi-ara-kisa-kisa-fest-dort",
+      "source": "Biletinial"
+    },
+    {
       "id": "c1a9287fb7d9",
       "title": "Gözlerimi Kaparım Vazifemi Yaparım",
       "category": "Tiyatro & Sahne",
@@ -121,18 +121,6 @@
       "price": "₺250",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/unutulan-sevi-kurallari-202611121521f79abee7fbb745a9a541d7a3e1075643.jpeg",
       "url": "https://biletinial.com/tr-tr/tiyatro/unutulan-sevi-kurallari",
-      "source": "Biletinial"
-    },
-    {
-      "id": "619c40e2e322",
-      "title": "Hangi Ara",
-      "category": "Festival & Parti",
-      "date_iso": "2026-12-16T20:00:00",
-      "date_display": "16 Aralık 2026 • 20:00",
-      "venue": "Baküs Sahne, Antalya",
-      "price": "₺300",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hangi-ara-kisa-kisa-fest-4-2026101511359652a2b26bc8d448ea098c11c1ebebef8.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/hangi-ara-kisa-kisa-fest-dort",
       "source": "Biletinial"
     },
     {
@@ -184,6 +172,18 @@
       "source": "Bubilet"
     },
     {
+      "id": "528ed2f7e3cc",
+      "title": "Tarihi Ebru Sanat Tasarimi",
+      "category": "Konser & Müzik",
+      "date_iso": "2026-12-16T23:23:00",
+      "date_display": "16 Aralık 2026 • 23:23",
+      "venue": "Neo Club Kemer, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "",
+      "url": "https://www.biletix.com/etkinlik/AADC0/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "f2bdb9d18e90",
       "title": "Adil Ormanın Kahramanları",
       "category": "Tiyatro & Sahne",
@@ -208,18 +208,6 @@
       "source": "Biletix"
     },
     {
-      "id": "fcbb249d7b7b",
-      "title": "Tuna Kiremitçi - Şairin Şarkıları",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-17T20:00:00",
-      "date_display": "17 Aralık 2026 • 20:00",
-      "venue": "Antalya Türkan Şoray Kültür Merkezi",
-      "price": "₺1500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/tuna-kiremitci-sairin-sarkilari-akustik-konser-20264201122144a148d749add460f8d5c0d82c52277eb.jpg",
-      "url": "https://biletinial.com/tr-tr/muzik/tuna-kiremitci-sairin-sarkilari-akustik",
-      "source": "Biletinial"
-    },
-    {
       "id": "5db4d4648afe",
       "title": "Nafiye Nasıl Şarkıcı Olamadı",
       "category": "Tiyatro & Sahne",
@@ -227,7 +215,7 @@
       "date_display": "17 Aralık 2026 • 20:00",
       "venue": "Antalya",
       "price": "₺650",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nafiye-nasil-sarkici-olamadi-2026916175255f1a20bfc537b4cd09233a21096089096.jpg",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/nafiye-nasil-sarkici-olamadi-20261216112532e6195ee150e94fb994ac25961cd03b5c.png",
       "url": "https://biletinial.com/tr-tr/tiyatro/nafiye-nasil-sarkici-olamadi",
       "source": "Biletinial"
     },
@@ -496,15 +484,15 @@
       "source": "Biletinial"
     },
     {
-      "id": "2dbdeb01dc57",
-      "title": "Bir 80'ler Hikayesi - Müfit Can Saçıntı",
-      "category": "Festival & Parti",
+      "id": "78d739d56f5c",
+      "title": "Yokken Var",
+      "category": "Tiyatro & Sahne",
       "date_iso": "2026-12-19T20:00:00",
       "date_display": "19 Aralık 2026 • 20:00",
-      "venue": "Antalya Türkan Şoray Kültür Merkezi",
-      "price": "₺1300",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-80ler-hikayesi-mufit-can-sacinti-202572114353598d11af436404cbda798c28a1aa2516f.png",
-      "url": "https://biletinial.com/tr-tr/tiyatro/bir-80ler-hikayesi-mufit-can-sacinti",
+      "venue": "Baküs Sahne, Antalya",
+      "price": "₺500",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yokken-var-2026921178158ca22141d8214f8591c655435063dde1.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/yokken-var-",
       "source": "Biletinial"
     },
     {
@@ -748,18 +736,6 @@
       "source": "Biletix"
     },
     {
-      "id": "93e1df688294",
-      "title": "Huysuz",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-23T20:00:00",
-      "date_display": "23 Aralık 2026 • 20:00",
-      "venue": "Doğu Garajı Büyük Sahne, Antalya",
-      "price": "₺180",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/huysuz-antalya-sehir-tiyatrolari-202610201325358774ff1c9953428a9e84215572b62537.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/huysuz-ast",
-      "source": "Biletinial"
-    },
-    {
       "id": "513a2fe305bf",
       "title": "Espresso ve Eskiler",
       "category": "Tiyatro & Sahne",
@@ -769,6 +745,18 @@
       "price": "₺300",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/espresso-ve-eskiler-20261026949520c9a9e4a9adc461ead54b206a9983777.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/espresso-ve-eskiler",
+      "source": "Biletinial"
+    },
+    {
+      "id": "93e1df688294",
+      "title": "Huysuz",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-23T20:00:00",
+      "date_display": "23 Aralık 2026 • 20:00",
+      "venue": "Doğu Garajı Büyük Sahne, Antalya",
+      "price": "₺180",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/huysuz-antalya-sehir-tiyatrolari-202610201325358774ff1c9953428a9e84215572b62537.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/huysuz-ast",
       "source": "Biletinial"
     },
     {
@@ -1249,6 +1237,18 @@
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5JBEB-26su.avif",
       "url": "https://www.biletix.com/etkinlik/5JBEB/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "cf41db0cb075",
+      "title": "Neo Club Kemer - New Year Party 2027",
+      "category": "Festival & Parti",
+      "date_iso": "2026-12-31T20:00:00",
+      "date_display": "31 Aralık 2026 • 20:00",
+      "venue": "Neo Club Kemer, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5RMZ4-26su.avif",
+      "url": "https://www.biletix.com/etkinlik/5RMZ4/TURKIYE/tr",
       "source": "Biletix"
     },
     {
