@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "18.12.2026 14:05",
-  "total_count": 169,
+  "updated_at": "19.12.2026 13:36",
+  "total_count": 163,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -20,8 +20,8 @@
       "id": "233ea98fb93d",
       "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-18T06:15:00",
-      "date_display": "18 Aralık 2026 • 06:15",
+      "date_iso": "2026-12-19T06:15:00",
+      "date_display": "19 Aralık 2026 • 06:15",
       "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
@@ -32,8 +32,8 @@
       "id": "d7ec36347fdc",
       "title": "Antalya Kum Heykel Müzesi - 2026",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-18T09:00:00",
-      "date_display": "18 Aralık 2026 • 09:00",
+      "date_iso": "2026-12-19T09:00:00",
+      "date_display": "19 Aralık 2026 • 09:00",
       "venue": "Antalya Kum Heykel Müzesi",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
@@ -41,124 +41,16 @@
       "source": "Biletix"
     },
     {
-      "id": "d8751fcd4766",
-      "title": "Anda Kolektif - Nefes - Astroloji - Farkındalık Kampı",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-18T09:00:00",
-      "date_display": "18 Aralık 2026 • 09:00",
-      "venue": "Koala Otel Olympos, Antalya",
-      "price": "₺15000",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/anda-kolektif-nefes-astroloji-farkindalik-kampi-20261111125824107-f131fc2b09ef.jpg",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/anda-kolektif-nefes-astroloji-farkindalik-kampi",
-      "source": "Bubilet"
-    },
-    {
       "id": "1e6d6256c672",
       "title": "The Land of Legends Theme Park",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-18T10:00:00",
-      "date_display": "18 Aralık 2026 • 10:00",
+      "date_iso": "2026-12-19T10:00:00",
+      "date_display": "19 Aralık 2026 • 10:00",
       "venue": "The Land of Legends, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
       "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
       "source": "Biletix"
-    },
-    {
-      "id": "809424a96d1c",
-      "title": "Söz Sende (Konuşma ve Diksiyon)",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-18T20:00:00",
-      "date_display": "18 Aralık 2026 • 20:00",
-      "venue": "Özgün Sahne, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN03-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5IN03/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "c8f5d00f795b",
-      "title": "Bruckner’ın Görkemli Dünyası | Antalya Devlet Senfoni Orkestrası - DenizBank Konserleri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-18T20:00:00",
-      "date_display": "18 Aralık 2026 • 20:00",
-      "venue": "A.K.M. Aspendos Salonu, Antalya",
-      "price": "₺215",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/brucknerin-gorkemli-dunyasi-antalya-devlet-senfoni-orkestrasi-20269251718424585e29d13464bd0b955eea7ec860c09.jpg",
-      "url": "https://biletinial.com/tr-tr/muzik/brucknerin-gorkemli-dunyasi-antalya-devlet-senfoni-orkestrasi",
-      "source": "Biletinial"
-    },
-    {
-      "id": "3811fb92b0c4",
-      "title": "Bir İhtimal Daha Var",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-18T20:00:00",
-      "date_display": "18 Aralık 2026 • 20:00",
-      "venue": "Mall of Antalya Küçük Salon",
-      "price": "₺300",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/bir-ihtimal-daha-var-20261281055372eeba52f3a94464abc4dac99c8c83108.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/bir-ihtimal-daha-var",
-      "source": "Biletinial"
-    },
-    {
-      "id": "b105b23f6a0e",
-      "title": "İnsan Olduğunuz Doğrulanıyor",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-18T20:00:00",
-      "date_display": "18 Aralık 2026 • 20:00",
-      "venue": "Antalya - Doğu Garajı KTM - Performans Sahne 1",
-      "price": "₺300",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/insan-oldugunuz-dogrulaniyor-20261121041266de912acbf3a43c38fd9b9889650ba34.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/insan-oldugunuz-dogrulaniyor",
-      "source": "Biletinial"
-    },
-    {
-      "id": "ca410c50bc3c",
-      "title": "Gülden Karaböcek- Bir Ömürlük Nostalji",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-18T20:00:00",
-      "date_display": "18 Aralık 2026 • 20:00",
-      "venue": "Atatürk Kültür Merkezi - Aspendos Salonu, Antalya",
-      "price": "₺990",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/gulden-karabocek-bir-omurluk-nostalji-20260918163951537-7576117f956c.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/gulden-karabocek-bir-omurluk-nostalji",
-      "source": "Bubilet"
-    },
-    {
-      "id": "d21ff744c574",
-      "title": "Bir 80'ler Hikayesi - Müfit Can Saçıntı",
-      "category": "Festival & Parti",
-      "date_iso": "2026-12-18T20:00:00",
-      "date_display": "18 Aralık 2026 • 20:00",
-      "venue": "Türkan Şoray Kültür Merkezi - Antalya",
-      "price": "₺825",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/bir-80ler-hikayesi-mufit-can-sacinti-24106.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/bir-80ler-hikayesi-mufit-can-sacinti",
-      "source": "Bubilet"
-    },
-    {
-      "id": "62179a048f2a",
-      "title": "M Lisa Konseri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-18T21:30:00",
-      "date_display": "18 Aralık 2026 • 21:30",
-      "venue": "The Bar Kaleiçi, Antalya",
-      "price": "₺1250",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/m-lisa-konseri-37437.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/m-lisa-konseri",
-      "source": "Bubilet"
-    },
-    {
-      "id": "36e10ebe98e4",
-      "title": "Ogün Sanlısoy Konseri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-18T22:00:00",
-      "date_display": "18 Aralık 2026 • 22:00",
-      "venue": "Holly Stone Performance Hall Antalya",
-      "price": "₺600",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/ogun--sanlisoy--konseri--43397.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/ogun--sanlisoy--konseri-",
-      "source": "Bubilet"
     },
     {
       "id": "b605dab89ea6",
@@ -377,6 +269,30 @@
       "source": "Biletix"
     },
     {
+      "id": "5b8644ff75ce",
+      "title": "Kukla Kabare - Canlı Show",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-20T20:00:00",
+      "date_display": "20 Aralık 2026 • 20:00",
+      "venue": "Atatürk Kültür Merkezi - Aspendos Salonu, Antalya",
+      "price": "₺950",
+      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/kukla-kabare-bilgi-deryasi-canli-20260915092415659-b9cded4d6aa0.png",
+      "url": "https://www.bubilet.com.tr/antalya/etkinlik/kukla-kabare-bilgi-deryasi-canli",
+      "source": "Bubilet"
+    },
+    {
+      "id": "41f4a5df379d",
+      "title": "Ayna Konseri",
+      "category": "Konser & Müzik",
+      "date_iso": "2026-12-20T20:00:00",
+      "date_display": "20 Aralık 2026 • 20:00",
+      "venue": "Türkan Şoray Kültür Merkezi - Antalya",
+      "price": "₺1200",
+      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/ayna-konseri-65298.png",
+      "url": "https://www.bubilet.com.tr/antalya/etkinlik/ayna-konseri",
+      "source": "Bubilet"
+    },
+    {
       "id": "66bfeb7d735e",
       "title": "Ayna Konseri",
       "category": "Konser & Müzik",
@@ -459,30 +375,6 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/konforlu-huzursuzluk-kisa-kisa-fest-4-202610151044471278abfc279842498026698930655c54.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/konforlu-huzursuzluk-kisa-kisa-fest-dort",
       "source": "Biletinial"
-    },
-    {
-      "id": "5b8644ff75ce",
-      "title": "Kukla Kabare - Canlı Show",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-20T20:00:00",
-      "date_display": "20 Aralık 2026 • 20:00",
-      "venue": "Atatürk Kültür Merkezi - Aspendos Salonu, Antalya",
-      "price": "₺950",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/kukla-kabare-bilgi-deryasi-canli-20260915092415659-b9cded4d6aa0.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/kukla-kabare-bilgi-deryasi-canli",
-      "source": "Bubilet"
-    },
-    {
-      "id": "41f4a5df379d",
-      "title": "Ayna Konseri",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-20T20:00:00",
-      "date_display": "20 Aralık 2026 • 20:00",
-      "venue": "Türkan Şoray Kültür Merkezi - Antalya",
-      "price": "₺1200",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/ayna-konseri-65298.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/ayna-konseri",
-      "source": "Bubilet"
     },
     {
       "id": "b76470f3a5a5",
@@ -629,6 +521,18 @@
       "source": "Biletix"
     },
     {
+      "id": "da8d69e6a08d",
+      "title": "Afara – Bir Arabesk Müzikali | Uğur Aslan’la Bu Kez Baş Başa",
+      "category": "Konser & Müzik",
+      "date_iso": "2026-12-24T20:00:00",
+      "date_display": "24 Aralık 2026 • 20:00",
+      "venue": "Türkan Şoray Kültür Merkezi - Antalya",
+      "price": "₺1100",
+      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/afara-bir-arabesk-muzikali-ugur-aslanla-bu-kez-bas-basa-20261029161119089-f92b35de8bfd.png",
+      "url": "https://www.bubilet.com.tr/antalya/etkinlik/afara-bir-arabesk-muzikali-ugur-aslanla-bu-kez-bas-basa",
+      "source": "Bubilet"
+    },
+    {
       "id": "85a7b7185d2c",
       "title": "Festivalin Genç Sesleri: Can Özhan ile Keman ve Oda Müziği",
       "category": "Festival & Parti",
@@ -641,16 +545,16 @@
       "source": "Biletinial"
     },
     {
-      "id": "da8d69e6a08d",
-      "title": "Afara – Bir Arabesk Müzikali | Uğur Aslan’la Bu Kez Baş Başa",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-24T20:00:00",
-      "date_display": "24 Aralık 2026 • 20:00",
-      "venue": "Türkan Şoray Kültür Merkezi - Antalya",
-      "price": "₺1100",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/afara-bir-arabesk-muzikali-ugur-aslanla-bu-kez-bas-basa-20261029161119089-f92b35de8bfd.png",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/afara-bir-arabesk-muzikali-ugur-aslanla-bu-kez-bas-basa",
-      "source": "Bubilet"
+      "id": "809424a96d1c",
+      "title": "Söz Sende (Konuşma ve Diksiyon)",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-25T20:00:00",
+      "date_display": "25 Aralık 2026 • 20:00",
+      "venue": "Özgün Sahne, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN03-BU27.avif",
+      "url": "https://www.biletix.com/etkinlik/5IN03/TURKIYE/tr",
+      "source": "Biletix"
     },
     {
       "id": "147768be5442",
@@ -1253,6 +1157,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "389866908dfe",
+      "title": "Hayrettin ile Kaos Night",
+      "category": "Stand-Up & Komedi",
+      "date_iso": "2027-01-16T20:30:00",
+      "date_display": "16 Ocak 2027 • 20:30",
+      "venue": "Atatürk KM - Aspendos Salonu, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/hayrettinjojo-15-9-26-su.avif",
+      "url": "https://www.biletix.com/etkinlik/6HAY9/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "52d4701b3fb4",
       "title": "Can Ozan Konseri",
       "category": "Konser & Müzik",
@@ -1553,18 +1469,6 @@
       "source": "Biletix"
     },
     {
-      "id": "24df386fee00",
-      "title": "Prime Orchestra Rock Sympho Show",
-      "category": "Konser & Müzik",
-      "date_iso": "2027-02-02T20:00:00",
-      "date_display": "2 Şubat 2027 • 20:00",
-      "venue": "Kepez Mimar Sinan Kongre Merkezi, Antalya",
-      "price": "₺1420",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/prime-orchestra-rock-sympho-show-2026105132540a3b330236ff409389b15757e5e5d6a5.jpg",
-      "url": "https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show",
-      "source": "Biletinial"
-    },
-    {
       "id": "3db75b1ec04e",
       "title": "Prime Orchestra Rock Sympho Show",
       "category": "Konser & Müzik",
@@ -1575,6 +1479,18 @@
       "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/prime-orchestra-rock-sympho-show-20261003162307529-374d21ec40fa.jpg",
       "url": "https://www.bubilet.com.tr/antalya/etkinlik/prime-orchestra-rock-sympho-show",
       "source": "Bubilet"
+    },
+    {
+      "id": "24df386fee00",
+      "title": "Prime Orchestra Rock Sympho Show",
+      "category": "Konser & Müzik",
+      "date_iso": "2027-02-02T20:00:00",
+      "date_display": "2 Şubat 2027 • 20:00",
+      "venue": "Kepez Mimar Sinan Kongre Merkezi, Antalya",
+      "price": "₺1420",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/prime-orchestra-rock-sympho-show-2026105132540a3b330236ff409389b15757e5e5d6a5.jpg",
+      "url": "https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show",
+      "source": "Biletinial"
     },
     {
       "id": "62ce36af069c",
@@ -1805,6 +1721,18 @@
       "source": "Biletix"
     },
     {
+      "id": "ecebdf89e770",
+      "title": "Jül Sezar",
+      "category": "Konser & Müzik",
+      "date_iso": "2027-03-18T20:00:00",
+      "date_display": "18 Mart 2027 • 20:00",
+      "venue": "Alanya Kültür Merkezi - B Salonu, Antalya",
+      "price": "₺500",
+      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/jul-sezar-20260818093315372-8f9a6e1a9f0c.jpg",
+      "url": "https://www.bubilet.com.tr/antalya/etkinlik/jul-sezar",
+      "source": "Bubilet"
+    },
+    {
       "id": "1525460429e2",
       "title": "Cambazın Cenazesi",
       "category": "Tiyatro & Sahne",
@@ -1817,16 +1745,16 @@
       "source": "Biletinial"
     },
     {
-      "id": "ecebdf89e770",
-      "title": "Jül Sezar",
+      "id": "7c5edc160c11",
+      "title": "Pinhani",
       "category": "Konser & Müzik",
-      "date_iso": "2027-03-18T20:00:00",
-      "date_display": "18 Mart 2027 • 20:00",
-      "venue": "Alanya Kültür Merkezi - B Salonu, Antalya",
-      "price": "₺500",
-      "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/jul-sezar-20260818093315372-8f9a6e1a9f0c.jpg",
-      "url": "https://www.bubilet.com.tr/antalya/etkinlik/jul-sezar",
-      "source": "Bubilet"
+      "date_iso": "2027-03-20T22:00:00",
+      "date_display": "20 Mart 2027 • 22:00",
+      "venue": "The Bar, Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/pinhani-gorsel-bu.avif",
+      "url": "https://www.biletix.com/etkinlik/6SO07/TURKIYE/tr",
+      "source": "Biletix"
     },
     {
       "id": "5bda3bebada7",
