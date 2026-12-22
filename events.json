@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "21.12.2026 15:49",
-  "total_count": 157,
+  "updated_at": "22.12.2026 15:31",
+  "total_count": 162,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -20,8 +20,8 @@
       "id": "233ea98fb93d",
       "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-21T06:15:00",
-      "date_display": "21 Aralık 2026 • 06:15",
+      "date_iso": "2026-12-22T06:15:00",
+      "date_display": "22 Aralık 2026 • 06:15",
       "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
@@ -32,8 +32,8 @@
       "id": "d7ec36347fdc",
       "title": "Antalya Kum Heykel Müzesi - 2026",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-21T09:00:00",
-      "date_display": "21 Aralık 2026 • 09:00",
+      "date_iso": "2026-12-22T09:00:00",
+      "date_display": "22 Aralık 2026 • 09:00",
       "venue": "Antalya Kum Heykel Müzesi",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
@@ -44,24 +44,12 @@
       "id": "1e6d6256c672",
       "title": "The Land of Legends Theme Park",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-21T10:00:00",
-      "date_display": "21 Aralık 2026 • 10:00",
+      "date_iso": "2026-12-22T10:00:00",
+      "date_display": "22 Aralık 2026 • 10:00",
       "venue": "The Land of Legends, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
       "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "462626d9dc7f",
-      "title": "Konuşmadan Anlat - Hareket ve Yoga",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-21T20:00:00",
-      "date_display": "21 Aralık 2026 • 20:00",
-      "venue": "Özgün Sahne, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5IN07-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5IN07/TURKIYE/tr",
       "source": "Biletix"
     },
     {
@@ -95,33 +83,9 @@
       "date_iso": "2026-12-22T20:00:00",
       "date_display": "22 Aralık 2026 • 20:00",
       "venue": "Antalya Türkan Şoray Kültür Merkezi",
-      "price": "₺1285",
+      "price": "₺1025",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ozel-bir-rica-20269301314258603391089d7481da6570cae6e64db78.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/ozel-bir-rica",
-      "source": "Biletinial"
-    },
-    {
-      "id": "6002b2d4ebfa",
-      "title": "Keloğlan Dürüstlük Ülkesinde",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-22T20:00:00",
-      "date_display": "22 Aralık 2026 • 20:00",
-      "venue": "Antalya Nazım Hikmet Kongre ve Fuar Merkezi",
-      "price": "₺250",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/keloglan-durustluk-ulkesinde-202610113315f57386661d9f496ba226df8f0b16ad97.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/keloglan-durustluk-ulkesinde",
-      "source": "Biletinial"
-    },
-    {
-      "id": "5cf25753ca03",
-      "title": "Sevimli Dostlar Orman Macerası",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-22T20:00:00",
-      "date_display": "22 Aralık 2026 • 20:00",
-      "venue": "Antalya Nazım Hikmet Kongre ve Fuar Merkezi",
-      "price": "₺250",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sevimli-dostlar-orman-macerasi-20261221103646278664f62b64618b2e7f21c2a7fba5e.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/sevimli-dostlar-orman-macerasi",
       "source": "Biletinial"
     },
     {
@@ -134,6 +98,18 @@
       "price": "₺250",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/tembel-prens-20261011326472d7daf0b86fa443fb16db6cb520282a5.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/tembel-prens",
+      "source": "Biletinial"
+    },
+    {
+      "id": "5cf25753ca03",
+      "title": "Sevimli Dostlar Orman Macerası",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-22T20:00:00",
+      "date_display": "22 Aralık 2026 • 20:00",
+      "venue": "Antalya Nazım Hikmet Kongre ve Fuar Merkezi",
+      "price": "₺250",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sevimli-dostlar-orman-macerasi-20261221103646278664f62b64618b2e7f21c2a7fba5e.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sevimli-dostlar-orman-macerasi",
       "source": "Biletinial"
     },
     {
@@ -185,30 +161,6 @@
       "source": "Biletix"
     },
     {
-      "id": "122c5ac93577",
-      "title": "Buz Devri",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-23T20:00:00",
-      "date_display": "23 Aralık 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺250",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/buz-devri-tiyatro-oyunu-ozgun-2026101015475664df13a2f1cc472b85d778997151ced2.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/buz-devri-tiyatro-oyunu-biletleri",
-      "source": "Biletinial"
-    },
-    {
-      "id": "8483fd194c68",
-      "title": "İyilik Takımı Sevginin Gücü",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-23T20:00:00",
-      "date_display": "23 Aralık 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺250",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iyilik-takimi-sevginin-gucu-2023410171851.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/iyilik-takimi-sevginin-gucu",
-      "source": "Biletinial"
-    },
-    {
       "id": "93e1df688294",
       "title": "Huysuz",
       "category": "Tiyatro & Sahne",
@@ -230,18 +182,6 @@
       "price": "₺130",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/takintilar-antalya-sehir-tiyatrolari-20261020135732b8e0227b9f84419daeb18dcbd9afb1ef.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/takintilar-ast",
-      "source": "Biletinial"
-    },
-    {
-      "id": "e3db64cafb5d",
-      "title": "Sevimli Dostlar",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-23T20:00:00",
-      "date_display": "23 Aralık 2026 • 20:00",
-      "venue": "İbrahim Sözen Gençlik Merkezi, Antalya",
-      "price": "₺279",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sevimli-dostlar-tiyatro-ozgun-20261012956251516d30691874fa6a01ed52deaa52d05.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/sevimli-dostlar-tiyatro-oyunu",
       "source": "Biletinial"
     },
     {
@@ -279,6 +219,18 @@
       "image": "https://cdn.bubilet.com.tr/cdn-cgi/image/width=750,quality=80,format=auto/files/Etkinlik/jurnal-20260928070555776-781758eaa7a9.png",
       "url": "https://www.bubilet.com.tr/antalya/etkinlik/jurnal",
       "source": "Bubilet"
+    },
+    {
+      "id": "ca8feb1b971e",
+      "title": "Gökhan Özen | Antalya",
+      "category": "Konser & Müzik",
+      "date_iso": "2026-12-23T21:00:00",
+      "date_display": "23 Aralık 2026 • 21:00",
+      "venue": "Atatürk Kültür Merkezi - Aspendos Salonu, Antalya",
+      "price": "Passo'da İncele",
+      "image": "https://im.passo.com.tr/api/r/event/22122026122047-passo-gokhan-ozen-1920x1080.png?w=760&h=400",
+      "url": "https://www.passo.com.tr/tr/etkinlik/gokhan-ozen-akm-aspendos-salonu-biletleri/14707319",
+      "source": "Passo"
     },
     {
       "id": "adb098537c56",
@@ -389,18 +341,6 @@
       "source": "Biletinial"
     },
     {
-      "id": "0ed0217741df",
-      "title": "Kuşlar",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-25T20:00:00",
-      "date_display": "25 Aralık 2026 • 20:00",
-      "venue": "Doğu Garajı Performans Sahne 1, Antalya",
-      "price": "₺300",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuslar-olbia-20251231144222f1c69dc127074c85b3efa0ee83fad1ea.png",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kuslar-tiyatro",
-      "source": "Biletinial"
-    },
-    {
       "id": "f49ca7d28142",
       "title": "Tiyatro Sporu",
       "category": "Tiyatro & Sahne",
@@ -410,6 +350,18 @@
       "price": "₺300",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/tiyatro-sporu-ada-202656112939420078da160340538504f59702f64cf6.jpeg",
       "url": "https://biletinial.com/tr-tr/tiyatro/tiyatro-sporu-ada",
+      "source": "Biletinial"
+    },
+    {
+      "id": "0ed0217741df",
+      "title": "Kuşlar",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-25T20:00:00",
+      "date_display": "25 Aralık 2026 • 20:00",
+      "venue": "Doğu Garajı Performans Sahne 1, Antalya",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kuslar-olbia-20251231144222f1c69dc127074c85b3efa0ee83fad1ea.png",
+      "url": "https://biletinial.com/tr-tr/tiyatro/kuslar-tiyatro",
       "source": "Biletinial"
     },
     {
@@ -497,18 +449,6 @@
       "source": "Biletix"
     },
     {
-      "id": "e21ace6dd4bf",
-      "title": "KARISINA GÖRE BİR HALK DÜŞMANI",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-26T20:00:00",
-      "date_display": "26 Aralık 2026 • 20:00",
-      "venue": "Haşim İşcan K.M - DT Sahnesi, Antalya",
-      "price": "₺105",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karisina-gore-bir-halk-dusmani-antalya-dt-2026122110637f389e25f46e8443cb1e76f008a5d5ada.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/karisina-gore-bir-halk-dusmani-antalya-dt",
-      "source": "Biletinial"
-    },
-    {
       "id": "ba242143f04a",
       "title": "Fırtına",
       "category": "Tiyatro & Sahne",
@@ -542,6 +482,42 @@
       "price": "₺500",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mavi-inci-muzikali-20261214101813808d09d5746242d9abb5fda20f1f9045.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/mavi-inci-muzikali",
+      "source": "Biletinial"
+    },
+    {
+      "id": "1c5cd5fd2594",
+      "title": "Farklıyız ama Arkadaşız",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-26T20:00:00",
+      "date_display": "26 Aralık 2026 • 20:00",
+      "venue": "Tiyatro Özgün Sahnesi, Antalya",
+      "price": "₺250",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/farkliyiz-ama-arkadasiz-202611515223808dfcf1654ae4fe6990868bf4525d87f.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/farkliyiz-ama-arkadasiz",
+      "source": "Biletinial"
+    },
+    {
+      "id": "279f7d66d656",
+      "title": "Hacivat - Karagöz",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2026-12-26T20:00:00",
+      "date_display": "26 Aralık 2026 • 20:00",
+      "venue": "Tiyatro Özgün Sahnesi, Antalya",
+      "price": "₺250",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/hacivat-karagoz-2026101210242244ea727c0a4144a2eca3c475cdaa58.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/hacivat-karagoz",
+      "source": "Biletinial"
+    },
+    {
+      "id": "72bfe3cb8636",
+      "title": "Haydi Karına Koş",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2026-12-26T20:00:00",
+      "date_display": "26 Aralık 2026 • 20:00",
+      "venue": "Antalya Doğu Garajı K. T. M. - Performans Sahne 1",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/haydi-karina-kos-202692174220b73d59cb4504488b919237db3c2cbacd.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/haydi-karina-kos-agt",
       "source": "Biletinial"
     },
     {
@@ -602,18 +578,6 @@
       "price": "₺300",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/madagaskar-sirki-buyulu-dunya-turu-20269101111488382a8ac61864bebbf3e7b7e4fa68970.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/madagaskar-sirki-buyulu-dunya-turu",
-      "source": "Biletinial"
-    },
-    {
-      "id": "34a0ed20b1c0",
-      "title": "Jeanne D'arc'n Öteki Ölümü",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-28T20:00:00",
-      "date_display": "28 Aralık 2026 • 20:00",
-      "venue": "Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/jeanne-darcn-oteki-olumu-dada-202512191411362462cbabcbcb48dd80cdae540a61379c.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/jeanne-darcn-oteki-olumu-dada",
       "source": "Biletinial"
     },
     {
@@ -917,6 +881,42 @@
       "source": "Biletix"
     },
     {
+      "id": "122c5ac93577",
+      "title": "Buz Devri",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-01-03T20:00:00",
+      "date_display": "3 Ocak 2027 • 20:00",
+      "venue": "Antalya",
+      "price": "₺250",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/buz-devri-tiyatro-oyunu-ozgun-2026101015475664df13a2f1cc472b85d778997151ced2.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/buz-devri-tiyatro-oyunu-biletleri",
+      "source": "Biletinial"
+    },
+    {
+      "id": "8483fd194c68",
+      "title": "İyilik Takımı Sevginin Gücü",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2027-01-03T20:00:00",
+      "date_display": "3 Ocak 2027 • 20:00",
+      "venue": "Antalya",
+      "price": "₺250",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iyilik-takimi-sevginin-gucu-2023410171851.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/iyilik-takimi-sevginin-gucu",
+      "source": "Biletinial"
+    },
+    {
+      "id": "e3db64cafb5d",
+      "title": "Sevimli Dostlar",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-01-03T20:00:00",
+      "date_display": "3 Ocak 2027 • 20:00",
+      "venue": "Antalya",
+      "price": "₺279",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sevimli-dostlar-tiyatro-ozgun-20261012956251516d30691874fa6a01ed52deaa52d05.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sevimli-dostlar-tiyatro-oyunu",
+      "source": "Biletinial"
+    },
+    {
       "id": "3264cd80dd0b",
       "title": "Avukat Pathelin",
       "category": "Tiyatro & Sahne",
@@ -1001,18 +1001,6 @@
       "source": "Biletinial"
     },
     {
-      "id": "74bcc5167550",
-      "title": "ÜÇ KEDİ BİR DİLEK (Ç.O.) FİLOZOF ÇOCUKLAR PROJESİ",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2027-01-10T20:00:00",
-      "date_display": "10 Ocak 2027 • 20:00",
-      "venue": "Antalya",
-      "price": "₺80",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-20261026165144b76acedd5847487c9b74fc42f88e77df.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/uc-kedi-bir-dilek-co-filozof-cocuklar-projesi-dt",
-      "source": "Biletinial"
-    },
-    {
       "id": "d50e4341bab3",
       "title": "Ağır Roman",
       "category": "Tiyatro & Sahne",
@@ -1034,6 +1022,18 @@
       "price": "₺215",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/iki-basyapit-unutulmaz-bir-gece-20261130152441e1e5d511d1b54e73b8d8b05419187fca.jpg",
       "url": "https://biletinial.com/tr-tr/muzik/iki-basyapit-unutulmaz-bir-gece-adso",
+      "source": "Biletinial"
+    },
+    {
+      "id": "e21ace6dd4bf",
+      "title": "KARISINA GÖRE BİR HALK DÜŞMANI",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-01-16T20:00:00",
+      "date_display": "16 Ocak 2027 • 20:00",
+      "venue": "Haşim İşcan K.M - DT Sahnesi, Antalya",
+      "price": "₺105",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/karisina-gore-bir-halk-dusmani-antalya-dt-2026122110637f389e25f46e8443cb1e76f008a5d5ada.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/karisina-gore-bir-halk-dusmani-antalya-dt",
       "source": "Biletinial"
     },
     {
@@ -1118,6 +1118,18 @@
       "price": "₺300",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/dogaclama-komedya-uzun-hikaye-20261210102729abdd44fe0844a159a9cc7711d750e1f.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/dogaclama-komedya-ortaya-karisik",
+      "source": "Biletinial"
+    },
+    {
+      "id": "ea7a1e66473f",
+      "title": "Taylan Özgür Ölmez - Ahmet Kaya Gecesi",
+      "category": "Konser & Müzik",
+      "date_iso": "2027-01-20T20:00:00",
+      "date_display": "20 Ocak 2027 • 20:00",
+      "venue": "Antalya Türkan Şoray Kültür Merkezi",
+      "price": "₺900",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/taylan-ozgur-olmez-ahmet-kaya-gecesi-2026122117753adf035e4c79a456e874e50bde9c6e6b8.jpg",
+      "url": "https://biletinial.com/tr-tr/muzik/taylan-ozgur-olmez-ahmet-kaya-gecesi",
       "source": "Biletinial"
     },
     {
@@ -1301,6 +1313,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "7a914ab81457",
+      "title": "Selfie Park Antalya Ocak Hafta İçi",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2027-01-29T10:30:00",
+      "date_display": "29 Ocak 2027 • 10:30",
+      "venue": "Selfie Park Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5WBAC-selfie.avif",
+      "url": "https://www.biletix.com/etkinlik/6MWB0/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "8b6fac08daeb",
       "title": "29 Ocak Konseri - Antalya Devlet Senfoni Orkestrası",
       "category": "Konser & Müzik",
@@ -1349,18 +1373,6 @@
       "source": "Biletinial"
     },
     {
-      "id": "cdc858138e60",
-      "title": "Etekler ve Pantolonlar",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2027-01-30T20:00:00",
-      "date_display": "30 Ocak 2027 • 20:00",
-      "venue": "Antalya Türkan Şoray Kültür Merkezi",
-      "price": "₺1500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/etekler-ve-pantolonlar-202492311756f9cbf2d170ba4bd9a38ebd17f3d5b4d7.png",
-      "url": "https://biletinial.com/tr-tr/tiyatro/etekler-ve-pantolonlar",
-      "source": "Biletinial"
-    },
-    {
       "id": "0014a275adc5",
       "title": "Alevli Günler",
       "category": "Tiyatro & Sahne",
@@ -1370,6 +1382,18 @@
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/alevligunler-2SKC1.png",
       "url": "https://www.biletix.com/etkinlik/6SK14/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "168d42a78c79",
+      "title": "Selfie Park Antalya Ocak Hafta Sonu",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2027-01-31T10:30:00",
+      "date_display": "31 Ocak 2027 • 10:30",
+      "venue": "Selfie Park Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5WBAC-selfie.avif",
+      "url": "https://www.biletix.com/etkinlik/6MWB1/TURKIYE/tr",
       "source": "Biletix"
     },
     {
@@ -1577,6 +1601,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "8552974a1a69",
+      "title": "Selfie Park Antalya Şubat Hafta İçi",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2027-02-26T10:30:00",
+      "date_display": "26 Şubat 2027 • 10:30",
+      "venue": "Selfie Park Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5WBAC-selfie.avif",
+      "url": "https://www.biletix.com/etkinlik/6MWB2/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
       "id": "3a58cb30b588",
       "title": "Olağanüstü Bir Gece",
       "category": "Tiyatro & Sahne",
@@ -1586,6 +1622,18 @@
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5CXBI-olaganustubu26.avif",
       "url": "https://www.biletix.com/etkinlik/6CX02/TURKIYE/tr",
+      "source": "Biletix"
+    },
+    {
+      "id": "6ad6730be303",
+      "title": "Selfie Park Antalya Şubat Hafta Sonu",
+      "category": "Atölye & Çocuk",
+      "date_iso": "2027-02-28T10:30:00",
+      "date_display": "28 Şubat 2027 • 10:30",
+      "venue": "Selfie Park Antalya",
+      "price": "Biletix'te İncele",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/5WBAC-selfie.avif",
+      "url": "https://www.biletix.com/etkinlik/6MWB3/TURKIYE/tr",
       "source": "Biletix"
     },
     {
@@ -1851,6 +1899,18 @@
       "image": "https://www.biletix.com/static/images/live/event/eventimages/dehablmlr-4-12-26su.avif",
       "url": "https://www.biletix.com/etkinlik/6AHMA/TURKIYE/tr",
       "source": "Biletix"
+    },
+    {
+      "id": "661569d92e50",
+      "title": "Müfit Can Saçıntı - İtiraz Ediyorum",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-05-13T20:00:00",
+      "date_display": "13 Mayıs 2027 • 20:00",
+      "venue": "Antalya",
+      "price": "₺900",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/mufit-can-sacinti-itiraz-ediyorum-202310181655413ff2aaf4f11f4b6a80a41d7a0f5da127.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/mc-sacinti-itiraz-ediyorum-",
+      "source": "Biletinial"
     },
     {
       "id": "8a963f3197df",
