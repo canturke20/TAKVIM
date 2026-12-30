@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "29.12.2026 16:25",
-  "total_count": 148,
+  "updated_at": "30.12.2026 15:41",
+  "total_count": 147,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -20,8 +20,8 @@
       "id": "233ea98fb93d",
       "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-29T06:15:00",
-      "date_display": "29 Aralık 2026 • 06:15",
+      "date_iso": "2026-12-30T06:15:00",
+      "date_display": "30 Aralık 2026 • 06:15",
       "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
@@ -32,8 +32,8 @@
       "id": "d7ec36347fdc",
       "title": "Antalya Kum Heykel Müzesi - 2026",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-29T09:00:00",
-      "date_display": "29 Aralık 2026 • 09:00",
+      "date_iso": "2026-12-30T09:00:00",
+      "date_display": "30 Aralık 2026 • 09:00",
       "venue": "Antalya Kum Heykel Müzesi",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
@@ -44,24 +44,12 @@
       "id": "1e6d6256c672",
       "title": "The Land of Legends Theme Park",
       "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-29T10:00:00",
-      "date_display": "29 Aralık 2026 • 10:00",
+      "date_iso": "2026-12-30T10:00:00",
+      "date_display": "30 Aralık 2026 • 10:00",
       "venue": "The Land of Legends, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
       "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "8f9eb2c520ca",
-      "title": "Kime Niyet Kime Kısmet",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-30T20:00:00",
-      "date_display": "30 Aralık 2026 • 20:00",
-      "venue": "Özgün Sahne, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5FI02-kimeniyet.avif",
-      "url": "https://www.biletix.com/etkinlik/5IN17/TURKIYE/tr",
       "source": "Biletix"
     },
     {
@@ -324,7 +312,7 @@
       "date_display": "1 Ocak 2027 • 10:00",
       "venue": "The Land of Legends, Antalya",
       "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
+      "image": "https://www.biletix.com/static/images/live/event/eventimages/MASHA-6FNO1.avif",
       "url": "https://www.biletix.com/etkinlik/6FNO1/TURKIYE/tr",
       "source": "Biletix"
     },
@@ -437,18 +425,6 @@
       "source": "Biletinial"
     },
     {
-      "id": "e593b585e7b6",
-      "title": "Avukat Pierre Pathelin",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2027-01-05T20:00:00",
-      "date_display": "5 Ocak 2027 • 20:00",
-      "venue": "Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/avukat-pierre-pathelin-202610282141367f131576f14b4fcfbf7f2992c9db21b0.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/avukat-pierre-pathelin",
-      "source": "Biletinial"
-    },
-    {
       "id": "3264cd80dd0b",
       "title": "Avukat Pathelin",
       "category": "Tiyatro & Sahne",
@@ -485,6 +461,18 @@
       "source": "Biletinial"
     },
     {
+      "id": "915414492c0c",
+      "title": "Ziyaretçi",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-01-08T20:00:00",
+      "date_display": "8 Ocak 2027 • 20:00",
+      "venue": "Doğu Garajı Performans Sahne 1, Antalya",
+      "price": "₺450",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ziyaretci-avangart-202612241981605d24b38a78d4ae59950c9a4e51414da.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ziyaretci-avangart",
+      "source": "Biletinial"
+    },
+    {
       "id": "4435a2b0a731",
       "title": "Uyanış",
       "category": "Tiyatro & Sahne",
@@ -506,18 +494,6 @@
       "price": "₺500",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/gayb-2025131102139a7de4b0c01a34b2b8b0e9e3ce1c17e8b.png",
       "url": "https://biletinial.com/tr-tr/tiyatro/gayb",
-      "source": "Biletinial"
-    },
-    {
-      "id": "915414492c0c",
-      "title": "Ziyaretçi",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2027-01-08T20:00:00",
-      "date_display": "8 Ocak 2027 • 20:00",
-      "venue": "Doğu Garajı Performans Sahne 1, Antalya",
-      "price": "₺450",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ziyaretci-avangart-202612241981605d24b38a78d4ae59950c9a4e51414da.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/ziyaretci-avangart",
       "source": "Biletinial"
     },
     {
@@ -1145,18 +1121,6 @@
       "source": "Biletix"
     },
     {
-      "id": "4e09d4ad872d",
-      "title": "Rammstein Symphonic Experience",
-      "category": "Konser & Müzik",
-      "date_iso": "2027-02-03T20:00:00",
-      "date_display": "3 Şubat 2027 • 20:00",
-      "venue": "Antalya Türkan Şoray Kültür Merkezi",
-      "price": "₺2190",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/rammstein-symphonic-experience-20251229134328164bc4fb6002432c87ba90bfd03ad939.jpg",
-      "url": "https://biletinial.com/tr-tr/muzik/rammstein-symphonic-experience",
-      "source": "Biletinial"
-    },
-    {
       "id": "24df386fee00",
       "title": "Prime Orchestra Rock Sympho Show",
       "category": "Konser & Müzik",
@@ -1166,6 +1130,18 @@
       "price": "₺1420",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/prime-orchestra-rock-sympho-show-2026105132540a3b330236ff409389b15757e5e5d6a5.jpg",
       "url": "https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show",
+      "source": "Biletinial"
+    },
+    {
+      "id": "4e09d4ad872d",
+      "title": "Rammstein Symphonic Experience",
+      "category": "Konser & Müzik",
+      "date_iso": "2027-02-03T20:00:00",
+      "date_display": "3 Şubat 2027 • 20:00",
+      "venue": "Antalya Türkan Şoray Kültür Merkezi",
+      "price": "₺2190",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/rammstein-symphonic-experience-20251229134328164bc4fb6002432c87ba90bfd03ad939.jpg",
+      "url": "https://biletinial.com/tr-tr/muzik/rammstein-symphonic-experience",
       "source": "Biletinial"
     },
     {
@@ -1563,6 +1539,18 @@
       "image": "https://www.biletix.com/static/images/live/event/eventimages/soytarilar548193388_26su.avif",
       "url": "https://www.biletix.com/etkinlik/6BP03/TURKIYE/tr",
       "source": "Biletix"
+    },
+    {
+      "id": "fe39e43558a8",
+      "title": "Sürüklenmiş",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-03-27T20:00:00",
+      "date_display": "27 Mart 2027 • 20:00",
+      "venue": "Antalya",
+      "price": "₺1000",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/suruklenmis-20262201013255f464db597504bf3ad4cebb7c8623288.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/suruklenmis",
+      "source": "Biletinial"
     },
     {
       "id": "8d1372029a6b",
