@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "30.12.2026 15:41",
-  "total_count": 147,
+  "updated_at": "31.12.2026 15:57",
+  "total_count": 138,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -16,102 +16,6 @@
     "Passo"
   ],
   "events": [
-    {
-      "id": "233ea98fb93d",
-      "title": "Aspendos Balon Turu - Kasım & Aralık Ayı",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-30T06:15:00",
-      "date_display": "30 Aralık 2026 • 06:15",
-      "venue": "Aspendos Antik Tiyatro Yanı, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK0-aspendosbu26.avif",
-      "url": "https://www.biletix.com/etkinlik/5FCK2/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "d7ec36347fdc",
-      "title": "Antalya Kum Heykel Müzesi - 2026",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-30T09:00:00",
-      "date_display": "30 Aralık 2026 • 09:00",
-      "venue": "Antalya Kum Heykel Müzesi",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/antalyakum-bu26wde.avif",
-      "url": "https://www.biletix.com/etkinlik/5SAN3/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "1e6d6256c672",
-      "title": "The Land of Legends Theme Park",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-30T10:00:00",
-      "date_display": "30 Aralık 2026 • 10:00",
-      "venue": "The Land of Legends, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/thelandof-9-10-26-su.avif",
-      "url": "https://www.biletix.com/etkinlik/5PRK4/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "47582d1473b3",
-      "title": "Noel Baba'nın Geyikleri",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-30T20:00:00",
-      "date_display": "30 Aralık 2026 • 20:00",
-      "venue": "Antalya Nazım Hikmet Kültür Merkezi",
-      "price": "₺400",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/noel-babanin-geyikleri-caliskan-2026113955442967a24a26f24a688fbdc2b73a832db1.png",
-      "url": "https://biletinial.com/tr-tr/tiyatro/noel-babanin-geyikleri-tiyatro-oyunu",
-      "source": "Biletinial"
-    },
-    {
-      "id": "ad215e37c2b4",
-      "title": "Kusursuz",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2026-12-30T20:00:00",
-      "date_display": "30 Aralık 2026 • 20:00",
-      "venue": "Antalya Nazım Hikmet Kültür Merkezi",
-      "price": "₺400",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kusursuz-caliskan-202692521543be52aaf4cc10434ca745ce991c8382c7.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kusursuz-tiyatro-oyunu",
-      "source": "Biletinial"
-    },
-    {
-      "id": "9eb40b9c6897",
-      "title": "Ayan Beyan Doğaçlama",
-      "category": "Stand-Up & Komedi",
-      "date_iso": "2026-12-30T20:00:00",
-      "date_display": "30 Aralık 2026 • 20:00",
-      "venue": "Kırmızı Kalem Çadır Sahne, Antalya",
-      "price": "₺500",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ayan-beyan-dogaclama-2026112112732e6c48edc99c4459286c14248f0559c7d.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/ayan-beyan-dogaclama-kks",
-      "source": "Biletinial"
-    },
-    {
-      "id": "f57d6006f1cf",
-      "title": "Antalya Classic SPA & Wellness - Türk Hamamı - Masaj ve Havuz Deneyimi",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-31T09:00:00",
-      "date_display": "31 Aralık 2026 • 09:00",
-      "venue": "Renex SPA, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5FCK3-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5FCK3/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "f18caa3d54ee",
-      "title": "Selfie Park Antalya Aralık Hafta İçi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T10:30:00",
-      "date_display": "31 Aralık 2026 • 10:30",
-      "venue": "Selfie Park Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5WBAC-selfie.avif",
-      "url": "https://www.biletix.com/etkinlik/5WBAS/TURKIYE/tr",
-      "source": "Biletix"
-    },
     {
       "id": "041967c28bd7",
       "title": "Mozaik Lamba Atölyesi",
@@ -506,6 +410,18 @@
       "price": "₺300",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/tiyatro-sporu-ada-202656112939420078da160340538504f59702f64cf6.jpeg",
       "url": "https://biletinial.com/tr-tr/tiyatro/tiyatro-sporu-ada",
+      "source": "Biletinial"
+    },
+    {
+      "id": "4734d59a78df",
+      "title": "Sahne 7 (Doğaçlama Tiyatro Gösterimi)",
+      "category": "Stand-Up & Komedi",
+      "date_iso": "2027-01-08T20:00:00",
+      "date_display": "8 Ocak 2027 • 20:00",
+      "venue": "Antalya İpekten Sahne",
+      "price": "₺300",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/sahne-7-dogaclama-tiyatro-gosterimi-202611301245521629a6faadf04349bced749f33b38acb.jpeg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/sahne-yedi-dogaclama-tiyatro-gosterimi",
       "source": "Biletinial"
     },
     {
@@ -977,18 +893,6 @@
       "source": "Biletix"
     },
     {
-      "id": "53abe020fa58",
-      "title": "Colemêrg Collective",
-      "category": "Konser & Müzik",
-      "date_iso": "2027-01-29T20:00:00",
-      "date_display": "29 Ocak 2027 • 20:00",
-      "venue": "ASSİM Abdullah Sevimçok Sivil Toplum ve İnovasyon Merkezi, Antalya",
-      "price": "₺1012",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/colemrg-collective-202625125941691be3e7dde44f48207613c2f511e15.jpg",
-      "url": "https://biletinial.com/tr-tr/muzik/colemerg-collective",
-      "source": "Biletinial"
-    },
-    {
       "id": "8b6fac08daeb",
       "title": "29 Ocak Konseri - Antalya Devlet Senfoni Orkestrası",
       "category": "Konser & Müzik",
@@ -1121,18 +1025,6 @@
       "source": "Biletix"
     },
     {
-      "id": "24df386fee00",
-      "title": "Prime Orchestra Rock Sympho Show",
-      "category": "Konser & Müzik",
-      "date_iso": "2027-02-03T20:00:00",
-      "date_display": "3 Şubat 2027 • 20:00",
-      "venue": "Antalya Atatürk Kültür Merkezi - Aspendos Salonu",
-      "price": "₺1420",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/prime-orchestra-rock-sympho-show-2026105132540a3b330236ff409389b15757e5e5d6a5.jpg",
-      "url": "https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show",
-      "source": "Biletinial"
-    },
-    {
       "id": "4e09d4ad872d",
       "title": "Rammstein Symphonic Experience",
       "category": "Konser & Müzik",
@@ -1142,6 +1034,18 @@
       "price": "₺2190",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/rammstein-symphonic-experience-20251229134328164bc4fb6002432c87ba90bfd03ad939.jpg",
       "url": "https://biletinial.com/tr-tr/muzik/rammstein-symphonic-experience",
+      "source": "Biletinial"
+    },
+    {
+      "id": "24df386fee00",
+      "title": "Prime Orchestra Rock Sympho Show",
+      "category": "Konser & Müzik",
+      "date_iso": "2027-02-03T20:00:00",
+      "date_display": "3 Şubat 2027 • 20:00",
+      "venue": "Antalya Atatürk Kültür Merkezi - Aspendos Salonu",
+      "price": "₺1420",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/prime-orchestra-rock-sympho-show-2026105132540a3b330236ff409389b15757e5e5d6a5.jpg",
+      "url": "https://biletinial.com/tr-tr/muzik/prime-orchestra-rock-sympho-show",
       "source": "Biletinial"
     },
     {
@@ -1419,18 +1323,6 @@
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/yan-rol-20261030142422fa1104607dd4eb08ccdbcedb334d768.jpg",
       "url": "https://biletinial.com/tr-tr/tiyatro/yan-rol",
       "source": "Biletinial"
-    },
-    {
-      "id": "e56bc5e06abb",
-      "title": "Kirill Richter - Towards the Belove",
-      "category": "Konser & Müzik",
-      "date_iso": "2027-03-14T20:00:00",
-      "date_display": "14 Mart 2027 • 20:00",
-      "venue": "Atatürk KM - Aspendos Salonu, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5WEM8-2-9-26.avif",
-      "url": "https://www.biletix.com/etkinlik/6WEM0/TURKIYE/tr",
-      "source": "Biletix"
     },
     {
       "id": "a66edfc6d9a0",
