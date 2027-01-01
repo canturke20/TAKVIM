@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "31.12.2026 15:57",
-  "total_count": 138,
+  "updated_at": "01.01.2027 16:29",
+  "total_count": 123,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -12,202 +12,9 @@
   "sources": [
     "Biletinial",
     "Biletix",
-    "Bubilet",
-    "Passo"
+    "Bubilet"
   ],
   "events": [
-    {
-      "id": "041967c28bd7",
-      "title": "Mozaik Lamba Atölyesi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T18:30:00",
-      "date_display": "31 Aralık 2026 • 18:30",
-      "venue": "Antalya Workshop Experience",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5U014-mozaikbu26.avif",
-      "url": "https://www.biletix.com/etkinlik/5U028/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "1144e196b849",
-      "title": "Tufting Atölyesi - Aralık",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T19:00:00",
-      "date_display": "31 Aralık 2026 • 19:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/tuffing-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5HKSN/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "082f0b454c76",
-      "title": "Erkan Güleryüz & Orkestrası ile 2027 Yılbaşı Galası",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-31T19:30:00",
-      "date_display": "31 Aralık 2026 • 19:30",
-      "venue": "Megasaray Westbeach, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5STT4-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5STT4/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "a1df52be643f",
-      "title": "Parfüm Atölyesi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T19:30:00",
-      "date_display": "31 Aralık 2026 • 19:30",
-      "venue": "Antalya Workshop Experience",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5U002-parfum.png",
-      "url": "https://www.biletix.com/etkinlik/5U027/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "bb1e81f79dbe",
-      "title": "Takı Charm Tasarım Atölyesi- Aralık Ayı Etkinlikleri",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/charmatolye-19-10-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5EHHJ/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "0a42238cb6a2",
-      "title": "Parfüm Yapım Atölyesi - Aralık Ayı Etkinlikleri",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5EHHC-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5EHHL/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "7d9114b6bf55",
-      "title": "Kumda Türk Kahvesi Atölyesi ve Fal Bakımı",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HK82-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5HK90/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "f15ab491fb35",
-      "title": "Vitray Boyama Atölyesi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HK91-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5HK99/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "76ba3f678df1",
-      "title": "Dünya Çayları ve Türk Çayı Demleme Atölyesi - Aralık",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HKSX-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5HKSZ/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "6d38e2a7352c",
-      "title": "Mozaik Mumluk Atölyesi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HKT6-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5HKT8/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "9391b1d37cf6",
-      "title": "Seramik Boyama Atölyesi",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5HKT9-BU27.avif",
-      "url": "https://www.biletix.com/etkinlik/5HKU7/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "daab073e2096",
-      "title": "Kinusaiga Atölyesi - Aralık",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/kinusaiga-21-10-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5HLS8/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "9e78e9a80052",
-      "title": "Mozaik Lamba Atölyesi - Aralık",
-      "category": "Atölye & Çocuk",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Highlights in Antalya Workshops",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/mozaiklamba-21-10-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5HLT8/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "5cdf785c5b7c",
-      "title": "Tan Taşçı ile Yılbaşı",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "DoubleTree by Hilton Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5JBEB-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5JBEB/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "cf41db0cb075",
-      "title": "Neo Club Kemer - New Year Party 2027",
-      "category": "Festival & Parti",
-      "date_iso": "2026-12-31T20:00:00",
-      "date_display": "31 Aralık 2026 • 20:00",
-      "venue": "Neo Club Kemer, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "https://www.biletix.com/static/images/live/event/eventimages/5RMZ4-26su.avif",
-      "url": "https://www.biletix.com/etkinlik/5RMZ4/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "d867e1c54335",
-      "title": "Tan Taşçı ile Yılbaşı Gecesi | Antalya",
-      "category": "Konser & Müzik",
-      "date_iso": "2026-12-31T21:00:00",
-      "date_display": "31 Aralık 2026 • 21:00",
-      "venue": "DoubleTree by Hilton Antalya City Centre",
-      "price": "Passo'da İncele",
-      "image": "https://im.passo.com.tr/api/r/event/17112026110847-tan_tasc.jpg?w=760&h=400",
-      "url": "https://www.passo.com.tr/tr/etkinlik/tan-tasci-doubletree-by-hilton-antalya-konser-biletleri-passo/14113319",
-      "source": "Passo"
-    },
     {
       "id": "2c4f469b469b",
       "title": "The Land of Legends Theme Park 2027",
@@ -365,18 +172,6 @@
       "source": "Biletinial"
     },
     {
-      "id": "915414492c0c",
-      "title": "Ziyaretçi",
-      "category": "Tiyatro & Sahne",
-      "date_iso": "2027-01-08T20:00:00",
-      "date_display": "8 Ocak 2027 • 20:00",
-      "venue": "Doğu Garajı Performans Sahne 1, Antalya",
-      "price": "₺450",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ziyaretci-avangart-202612241981605d24b38a78d4ae59950c9a4e51414da.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/ziyaretci-avangart",
-      "source": "Biletinial"
-    },
-    {
       "id": "4435a2b0a731",
       "title": "Uyanış",
       "category": "Tiyatro & Sahne",
@@ -398,6 +193,18 @@
       "price": "₺500",
       "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/gayb-2025131102139a7de4b0c01a34b2b8b0e9e3ce1c17e8b.png",
       "url": "https://biletinial.com/tr-tr/tiyatro/gayb",
+      "source": "Biletinial"
+    },
+    {
+      "id": "915414492c0c",
+      "title": "Ziyaretçi",
+      "category": "Tiyatro & Sahne",
+      "date_iso": "2027-01-08T20:00:00",
+      "date_display": "8 Ocak 2027 • 20:00",
+      "venue": "Doğu Garajı Performans Sahne 1, Antalya",
+      "price": "₺450",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/ziyaretci-avangart-202612241981605d24b38a78d4ae59950c9a4e51414da.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/ziyaretci-avangart",
       "source": "Biletinial"
     },
     {
@@ -1287,6 +1094,18 @@
       "image": "https://www.biletix.com/static/images/live/event/eventimages/5WBAC-selfie.avif",
       "url": "https://www.biletix.com/etkinlik/6MWB3/TURKIYE/tr",
       "source": "Biletix"
+    },
+    {
+      "id": "467eaf48710f",
+      "title": "Seda Yüz Stand Up",
+      "category": "Stand-Up & Komedi",
+      "date_iso": "2027-02-28T20:00:00",
+      "date_display": "28 Şubat 2027 • 20:00",
+      "venue": "Antalya Türkan Şoray Kültür Merkezi",
+      "price": "₺850",
+      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/seda-yuz-stand-up-20241228153248309f96d1cae94bae9ebd34a5726748cb.jpg",
+      "url": "https://biletinial.com/tr-tr/tiyatro/seda-yuz-stand-up-",
+      "source": "Biletinial"
     },
     {
       "id": "d99fb96a30d4",
