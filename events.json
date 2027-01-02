@@ -1,7 +1,7 @@
 {
   "city": "Antalya",
-  "updated_at": "01.01.2027 16:29",
-  "total_count": 123,
+  "updated_at": "02.01.2027 15:02",
+  "total_count": 121,
   "categories": [
     "Atölye & Çocuk",
     "Festival & Parti",
@@ -19,37 +19,13 @@
       "id": "2c4f469b469b",
       "title": "The Land of Legends Theme Park 2027",
       "category": "Atölye & Çocuk",
-      "date_iso": "2027-01-01T10:00:00",
-      "date_display": "1 Ocak 2027 • 10:00",
+      "date_iso": "2027-01-02T10:00:00",
+      "date_display": "2 Ocak 2027 • 10:00",
       "venue": "The Land of Legends, Antalya",
       "price": "Biletix'te İncele",
       "image": "https://www.biletix.com/static/images/live/event/eventimages/MASHA-6FNO1.avif",
       "url": "https://www.biletix.com/etkinlik/6FNO1/TURKIYE/tr",
       "source": "Biletix"
-    },
-    {
-      "id": "eee8edce3294",
-      "title": "Kendine Özgün (Doğaçlama) – Yılbaşı Özel",
-      "category": "Stand-Up & Komedi",
-      "date_iso": "2027-01-01T20:00:00",
-      "date_display": "1 Ocak 2027 • 20:00",
-      "venue": "Özgün Sahne, Antalya",
-      "price": "Biletix'te İncele",
-      "image": "",
-      "url": "https://www.biletix.com/etkinlik/5IN18/TURKIYE/tr",
-      "source": "Biletix"
-    },
-    {
-      "id": "72041fa84898",
-      "title": "Kendine Özgün Doğaçlama - Yılbaşı Özel",
-      "category": "Stand-Up & Komedi",
-      "date_iso": "2027-01-01T20:00:00",
-      "date_display": "1 Ocak 2027 • 20:00",
-      "venue": "Tiyatro Özgün Sahnesi, Antalya",
-      "price": "₺250",
-      "image": "https://b6s54eznn8xq.merlincdn.net/Uploads/Films/kendine-ozgun-dogaclama-yilbasi-ozel-20261231349247642dbb69b2c47709c8b49b0392986f3.jpg",
-      "url": "https://biletinial.com/tr-tr/tiyatro/kendine-ozgun-dogaclama-yilbasi-ozel",
-      "source": "Biletinial"
     },
     {
       "id": "35eda6aefe63",
